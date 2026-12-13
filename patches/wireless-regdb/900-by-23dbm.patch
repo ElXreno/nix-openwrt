@@ -1,0 +1,15 @@
+diff --git a/db.txt b/db.txt
+index 7aff3fb..d0d51c2 100644
+--- a/db.txt
++++ b/db.txt
+@@ -388,8 +388,8 @@ country BW: DFS-ETSI
+ 
+ country BY: DFS-ETSI
+ 	(2402 - 2482 @ 40), (20)
+-	(5170 - 5250 @ 80), (20), AUTO-BW
+-	(5250 - 5330 @ 80), (20), DFS, AUTO-BW
++	(5170 - 5250 @ 80), (23), AUTO-BW
++	(5250 - 5330 @ 80), (23), DFS, AUTO-BW
+ 	(5490 - 5710 @ 160), (27), DFS
+ 
+ country BZ: DFS-JP

@@ -71,6 +71,11 @@ in
     '';
   };
 
+  backports = pkgs.fetchurl {
+    url = "https://github.com/openwrt/backports/releases/download/backports-v7.2/backports-7.2.tar.zst";
+    hash = "sha256-bsdqTLCYi1OCsvxQU2EKVq2pC472paTygHzUM7rblFQ=";
+  };
+
   stockRecovery = pkgs.fetchurl {
     url = "https://osvault.keenetic.net/KN-1012/5.02/KN-1012_draft_5.02.C.1.0-1.bin";
     hash = "sha256-9Szc8k4kjC1Rm0ON/tvS82feOoUZlgUo5vXnSjW10GA=";

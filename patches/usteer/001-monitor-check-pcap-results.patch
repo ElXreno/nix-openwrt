@@ -1,0 +1,27 @@
+diff --git a/monitor.c b/monitor.c
+index 6257837..a29ef00 100644
+--- a/monitor.c
++++ b/monitor.c
+@@ -190,8 +190,10 @@ int main(int argc, char **argv)
+ 			return 1;
+ 	}
+ 
+-	pcap_compile(pcap, &fp, "port "APMGR_PORT_STR, 1, PCAP_NETMASK_UNKNOWN);
+-	pcap_setfilter(pcap, &fp);
++	if (pcap_compile(pcap, &fp, "port "APMGR_PORT_STR, 1, PCAP_NETMASK_UNKNOWN) < 0)
++		return 1;
++	if (pcap_setfilter(pcap, &fp) < 0)
++		return 1;
+ 
+ 	switch (pcap_datalink(pcap)) {
+ 	case DLT_EN10MB:
+@@ -205,7 +207,8 @@ int main(int argc, char **argv)
+ 		return -1;
+ 	}
+ 
+-	pcap_loop(pcap, 0, recv_packet, NULL);
++	if (pcap_loop(pcap, 0, recv_packet, NULL) < 0)
++		return 1;
+ 	pcap_close(pcap);
+ 
+ 	return 0;
