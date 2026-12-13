@@ -1,0 +1,32 @@
+diff --git a/drivers/net/phy/sfp.c b/drivers/net/phy/sfp.c
+index 4e75462..2b02c43 100644
+--- a/drivers/net/phy/sfp.c
++++ b/drivers/net/phy/sfp.c
+@@ -513,6 +513,13 @@ static void sfp_quirk_disable_autoneg(const struct sfp_eeprom_id *id,
+ 	linkmode_clear_bit(ETHTOOL_LINK_MODE_Autoneg_BIT, caps->link_modes);
+ }
+ 
++static void sfp_quirk_odi_2500basex(const struct sfp_eeprom_id *id,
++				    struct sfp_module_caps *caps)
++{
++	sfp_quirk_2500basex(id, caps);
++	sfp_quirk_disable_autoneg(id, caps);
++}
++
+ static void sfp_quirk_oem_2_5g(const struct sfp_eeprom_id *id,
+ 			       struct sfp_module_caps *caps)
+ {
+@@ -674,6 +681,13 @@ static const struct sfp_quirk sfp_quirks[] = {
+ 	SFP_QUIRK_S("ZOERAX", "SFP-2.5G-T", sfp_quirk_oem_2_5g),
+ 	SFP_QUIRK_S("TP-LINK", "TL-SM410U", sfp_quirk_oem_2_5g),
+ 	SFP_QUIRK("ZYXEL", "PMG3000-D20B", sfp_quirk_disable_autoneg, sfp_fixup_zyxel),
++
++	// ODI DFP-34X-2C2/2C3 (RTL9601D) operate at 2500base-X without
++	// Clause 37 autoneg, but report 1000BASE-LX / 1250MBd in EEPROM
++	SFP_QUIRK("ODI", "DFP-34X-2C2", sfp_quirk_odi_2500basex,
++		  sfp_fixup_ignore_tx_fault_and_los),
++	SFP_QUIRK("ODI", "DFP-34X-2C3", sfp_quirk_odi_2500basex,
++		  sfp_fixup_ignore_tx_fault_and_los),
+ };
+ 
+ static size_t sfp_strlen(const char *str, size_t maxlen)
