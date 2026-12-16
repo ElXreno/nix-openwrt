@@ -1,6 +1,6 @@
 { pkgs }:
 let
-  rev = "ae93b1974cd1e9daf1ba58904186d77439e8520e";
+  rev = "627e6a56071c4e2f50a5dad0677e78223ca9c5fb";
 
   # https://github.com/openwrt/openwrt/pull/26930
   pr26930 =
@@ -45,15 +45,15 @@ let
       ];
 
   pinnedFeeds = pkgs.writeText "feeds.conf.default" ''
-    src-git packages https://git.openwrt.org/feed/packages.git^5da34d372f07ac6e179cbc9326764be057f2091c
-    src-git luci https://git.openwrt.org/project/luci.git^d257dca06838fcfac8fe40556b72b92c32af7ba3
+    src-git packages https://git.openwrt.org/feed/packages.git^2404ffb92ef3bc0aee45b434369a4a686f2a3af4
+    src-git luci https://git.openwrt.org/project/luci.git^98ab475989e5a98c80e650d1594765e5063ac0f8
     src-git routing https://git.openwrt.org/feed/routing.git^ea8633da9c461a9bdc62a0323439d31180762e03
     src-git telephony https://git.openwrt.org/feed/telephony.git^06feffc2c154993f555b43756ef7db6dd7e58225
   '';
 in
 {
   inherit rev;
-  version = "snapshot-2026-12-12";
+  version = "snapshot-2026-12-16";
 
   src = pkgs.applyPatches {
     name = "openwrt-${builtins.substring 0 10 rev}-patched";
@@ -61,13 +61,13 @@ in
       owner = "openwrt";
       repo = "openwrt";
       inherit rev;
-      hash = "sha256-t34PX5BnYYCPSS9LZbOIskZOaeUOgUh215erwWwUzwY=";
+      hash = "sha256-YFX9UNgeRtAGeB9QA2lzu+BRu7JYw5MtLvw9OgC/yG0=";
     };
     patches = pr26930;
     postPatch = ''
       cp ${pinnedFeeds} feeds.conf.default
-      printf '%s\n' 'r39271-ae93b1974c' > version
-      printf '%s\n' '1797098662' > version.date
+      printf '%s\n' 'r39430-627e6a5607' > version
+      printf '%s\n' '1797402723' > version.date
     '';
   };
 

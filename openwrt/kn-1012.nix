@@ -81,8 +81,7 @@ let
     "luci-app-watchcat"
     "etherwake"
     "luci-app-wol"
-    "ddns-scripts-cloudflare"
-    "luci-app-ddns"
+    "curl"
   ];
 
   metricsPackages = [
@@ -131,28 +130,11 @@ let
         [ "$rc" -eq 1 ]
       '';
 
-  usteerSdkPatch =
-    pkgs.runCommand "openwrt-sdk-usteer-pcap.patch"
-      {
-        nativeBuildInputs = [ pkgs.diffutils ];
-      }
-      ''
-        set +e
-        diff -u \
-          --label /dev/null \
-          --label b/feeds/packages/net/usteer/patches/001-monitor-check-pcap-results.patch \
-          /dev/null "${../patches/usteer/001-monitor-check-pcap-results.patch}" > "$out"
-        rc=$?
-        set -e
-        [ "$rc" -eq 1 ]
-      '';
-
   wifiPkgs = openwrt.mkPackages {
     packages = wifiPackages;
     downloadsHash = "sha256-3VqJjcC15GNeafNVZp0Fsfbzvt+mLDWBAMR5pGXRNpY=";
     patches = [
       nl80211Patch
-      usteerSdkPatch
     ];
     extraConfig = ''
       CONFIG_DEVEL=y
