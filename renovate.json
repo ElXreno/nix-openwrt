@@ -1,0 +1,71 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigests",
+    ":semanticCommits"
+  ],
+  "timezone": "Europe/Minsk",
+  "enabledManagers": [
+    "nix",
+    "github-actions",
+    "custom.regex"
+  ],
+  "gitIgnoredAuthors": [
+    "41898282+github-actions[bot]@users.noreply.github.com"
+  ],
+  "automergeStrategy": "squash",
+  "nix": {
+    "enabled": true
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true,
+    "schedule": ["before 4am on Monday"]
+  },
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^openwrt\\/sources\\.nix$/"],
+      "matchStrings": ["\\brev = \"(?<currentDigest>[0-9a-f]{40})\";"],
+      "datasourceTemplate": "git-refs",
+      "depNameTemplate": "openwrt/openwrt",
+      "packageNameTemplate": "https://github.com/openwrt/openwrt",
+      "currentValueTemplate": "refs/heads/main"
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^openwrt\\/sources\\.nix$/"],
+      "matchStrings": [
+        "src-git (?<depName>packages|luci|routing|telephony) https://git\\.openwrt\\.org/(?:feed|project)/[a-z]+\\.git\\^(?<currentDigest>[0-9a-f]{40})\\b"
+      ],
+      "datasourceTemplate": "git-refs",
+      "packageNameTemplate": "https://github.com/openwrt/{{{depName}}}",
+      "currentValueTemplate": "refs/heads/master"
+    }
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": ["*"],
+      "semanticCommitType": "build",
+      "semanticCommitScope": "deps"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "github actions",
+      "automerge": true
+    },
+    {
+      "matchManagers": ["nix"],
+      "matchUpdateTypes": ["digest"],
+      "enabled": false
+    },
+    {
+      "matchManagers": ["custom.regex"],
+      "groupName": "openwrt snapshot",
+      "semanticCommitScope": "openwrt",
+      "schedule": ["before 4am on Monday"],
+      "automerge": false
+    }
+  ]
+}

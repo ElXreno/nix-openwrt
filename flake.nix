@@ -76,6 +76,8 @@
         kn-1012 = kn1012.image;
       };
 
+      formatter.${system} = pkgs.nixfmt;
+
       devShells.${system}.default = pkgs.mkShell {
         packages = [
           pkgs.dnsmasq

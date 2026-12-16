@@ -29,7 +29,13 @@ nix run .#flash-kn-1012 -- --stock <eth-iface>
 - **New kernel/OpenWrt patch (file in tree):** drop the git-generated patch under `patches/` and wire it in `openwrt/kn-1012.nix` (`patches = { "target/linux/generic/pending-6.18/..." = ../patches/...; }`). Because `downloads` is a FOD, adding a kernel patch does not re-download sources; `fullBuild` compiles offline and caches the new ImageBuilder + SDK.
 - **Upstream PR / commit:** add `pkgs.fetchpatch` with the immutable `https://github.com/openwrt/openwrt/commit/<sha>.patch` URL to `openwrt/sources.nix`.
 - **Adding a package from already-compiled feeds:** add it to `imagePackages` in `openwrt/kn-1012.nix` (if already `=m` in `baseConfig`, only `mkImage` runs in seconds; otherwise enable `=m`, set `downloadsHash = pkgs.lib.fakeHash`, get the new hash, and rebuild).
-- **Bumping OpenWrt / feeds:** update `rev`, `version`, `version.date`, and `pinnedFeeds` in `openwrt/sources.nix`, recompute `downloadsHash` via `lib.fakeHash`, and drop any merged upstream `fetchpatch` entries.
+- **Bumping OpenWrt / feeds:** Renovate opens a grouped weekly PR for `openwrt/sources.nix` (`openwrt/openwrt` and the 4 feeds), `flake.lock`, and GitHub Actions. `.github/workflows/update-hashes.yml` runs `.github/scripts/update-hashes.sh` on `renovate/**` (and `workflow_dispatch`) to refresh `src.hash`, `version`/`version.date`, `backports`, and the six `downloadsHash` values, then runs `check.yml`.
+
+## CI and caching
+
+- `.github/workflows/check.yml` builds in stages (`lint` -> `base` -> parallel `packages` matrix -> `image`) and uploads `factory.bin`, `sysupgrade.bin`, and `sha256sums` as a workflow artifact.
+- `Mic92/hestia` caches intermediate builds and `openwrt-(sdk-)?downloads-*` in GitHub Actions cache with content-defined chunk deduplication (`upstream-cache-filter: true`); `.github/workflows/cache-gc.yml` trims it daily.
+- Built outputs (`openwrt-build`, the five package buckets, and `kn-1012`) are pushed to Cachix `elxreno` when `CACHIX_AUTH_TOKEN` is set; download FODs stay out of Cachix.
 
 ## Customizing from another flake
 

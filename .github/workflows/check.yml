@@ -1,0 +1,212 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      ref:
+        type: string
+        required: false
+        default: ""
+    secrets:
+      CACHIX_AUTH_TOKEN:
+        required: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref || '' }}
+          fetch-depth: 0
+
+      - name: Check Renovate hash state
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ] && [[ "${{ github.head_ref }}" == renovate/* ]]; then
+            if ! git diff --quiet "origin/${{ github.base_ref }}...HEAD" -- openwrt/sources.nix openwrt/kn-1012.nix; then
+              head_cn=$(git log -1 --format=%cn HEAD^2 2>/dev/null || git log -1 --format=%cn)
+              if [ "$head_cn" != "github-actions[bot]" ]; then
+                echo "skip=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+            fi
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
+
+      - name: Check formatting
+        run: nix run --inputs-from . nixpkgs#nixfmt -- --check flake.nix openwrt/*.nix
+
+      - name: Evaluate flake outputs
+        run: |
+          nix flake show --all-systems --no-write-lock-file
+          nix eval --no-write-lock-file --json '.#packages.x86_64-linux' --apply 'builtins.attrNames'
+
+  base:
+    needs: lint
+    if: needs.lint.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref || '' }}
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
+        with:
+          extra_nix_config: |
+            max-jobs = auto
+            cores = 0
+
+      - uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v18.0.0
+        with:
+          name: elxreno
+          skipPush: true
+
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          upstream-cache-filter: true
+          drain-timeout: "600"
+          read-only: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == true }}
+
+      - name: Build OpenWrt base
+        env:
+          CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+        run: |
+          img_drv=$(nix eval --no-write-lock-file --raw '.#packages.x86_64-linux.kn-1012.drvPath')
+          build_drv=$(nix-store -q --references "$img_drv" | grep 'openwrt-build-' | head -n1)
+          out=$(nix build -L --no-link --print-out-paths "${build_drv}^out")
+          if [ -n "${CACHIX_AUTH_TOKEN:-}" ]; then
+            cachix push elxreno "$out"
+          fi
+
+  packages:
+    needs: [lint, base]
+    if: needs.lint.outputs.skip != 'true'
+    name: packages (${{ matrix.bucket }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        bucket: [regdb, wifi, core, metrics, go]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref || '' }}
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
+        with:
+          extra_nix_config: |
+            max-jobs = auto
+            cores = 0
+
+      - uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v18.0.0
+        with:
+          name: elxreno
+          skipPush: true
+
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          upstream-cache-filter: true
+          drain-timeout: "600"
+          read-only: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == true }}
+
+      - name: Build ${{ matrix.bucket }} packages
+        env:
+          CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+        run: |
+          out=$(nix build -L --no-link --print-out-paths ".#packages.x86_64-linux.kn-1012-${{ matrix.bucket }}-pkgs^out")
+          if [ -n "${CACHIX_AUTH_TOKEN:-}" ]; then
+            cachix push elxreno "$out"
+          fi
+
+  image:
+    needs: [lint, packages]
+    if: needs.lint.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref || '' }}
+
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
+        with:
+          extra_nix_config: |
+            max-jobs = auto
+            cores = 0
+
+      - uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v18.0.0
+        with:
+          name: elxreno
+          skipPush: true
+
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      - uses: Mic92/hestia@dfed9ced335d28978ba74e513939a10db1f71025 # v3.1.0
+        with:
+          upstream-cache-filter: true
+          read-only: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == true }}
+
+      - name: Build firmware image and TFTP bundle
+        env:
+          CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+        run: |
+          img=$(nix build -L --no-link --print-out-paths '.#packages.x86_64-linux.kn-1012^out')
+          nix build -L --no-link '.#packages.x86_64-linux.kn-1012-tftp^out'
+          if [ -n "${CACHIX_AUTH_TOKEN:-}" ]; then
+            cachix push elxreno "$img"
+          fi
+          mkdir -p "$RUNNER_TEMP/firmware"
+          cp "$img"/openwrt-*-factory.bin "$img"/openwrt-*-sysupgrade.bin "$img"/sha256sums "$RUNNER_TEMP/firmware/"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: kn-1012-firmware
+          path: ${{ runner.temp }}/firmware
+          retention-days: 14
+
+  ci:
+    needs: [lint, base, packages, image]
+    if: always() && needs.lint.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check results
+        run: |
+          echo "lint=${{ needs.lint.result }} base=${{ needs.base.result }} packages=${{ needs.packages.result }} image=${{ needs.image.result }}"
+          [ "${{ needs.lint.result }}" = "success" ]
+          [ "${{ needs.base.result }}" = "success" ]
+          [ "${{ needs.packages.result }}" = "success" ]
+          [ "${{ needs.image.result }}" = "success" ]
