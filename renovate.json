@@ -31,7 +31,7 @@
       "datasourceTemplate": "git-refs",
       "depNameTemplate": "openwrt/openwrt",
       "packageNameTemplate": "https://github.com/openwrt/openwrt",
-      "currentValueTemplate": "refs/heads/main"
+      "currentValueTemplate": "main"
     },
     {
       "customType": "regex",
@@ -41,7 +41,7 @@
       ],
       "datasourceTemplate": "git-refs",
       "packageNameTemplate": "https://github.com/openwrt/{{{depName}}}",
-      "currentValueTemplate": "refs/heads/master"
+      "currentValueTemplate": "master"
     }
   ],
   "packageRules": [
