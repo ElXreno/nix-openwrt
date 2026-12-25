@@ -25,9 +25,6 @@ jobs:
       actions: write
       contents: read
     steps:
-      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
-      - uses: Mic92/hestia@3810628b712e04690a9b526954d6036ed3240410 # v3.2.0
-      - name: Run garbage collection
-        run: '"$HESTIA_BIN" gc ${{ inputs.dry-run && ''--dry-run'' || '''' }}'
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+      - uses: Mic92/hestia/gc@3810628b712e04690a9b526954d6036ed3240410 # v3.2.0
+        with:
+          dry-run: ${{ inputs.dry-run }}
