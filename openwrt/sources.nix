@@ -1,6 +1,6 @@
 { pkgs }:
 let
-  rev = "627e6a56071c4e2f50a5dad0677e78223ca9c5fb";
+  rev = "1e7005674ee9c266bdf60dc05e3ecbd083845e27";
 
   # https://github.com/openwrt/openwrt/pull/26930
   pr26930 =
@@ -45,9 +45,9 @@ let
       ];
 
   pinnedFeeds = pkgs.writeText "feeds.conf.default" ''
-    src-git packages https://git.openwrt.org/feed/packages.git^2404ffb92ef3bc0aee45b434369a4a686f2a3af4
-    src-git luci https://git.openwrt.org/project/luci.git^98ab475989e5a98c80e650d1594765e5063ac0f8
-    src-git routing https://git.openwrt.org/feed/routing.git^ea8633da9c461a9bdc62a0323439d31180762e03
+    src-git packages https://git.openwrt.org/feed/packages.git^5807154b1215d46084f94a30aed4d8453b81112c
+    src-git luci https://git.openwrt.org/project/luci.git^28ad5ea43adf49915dfa33cd6c1722421c9addfc
+    src-git routing https://git.openwrt.org/feed/routing.git^519acc39b13a55272937b13dee6c837c9dba1a8d
     src-git telephony https://git.openwrt.org/feed/telephony.git^06feffc2c154993f555b43756ef7db6dd7e58225
   '';
 in
