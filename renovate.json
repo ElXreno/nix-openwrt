@@ -65,6 +65,7 @@
       "groupName": "openwrt snapshot",
       "semanticCommitScope": "openwrt",
       "schedule": ["before 4am on Monday"],
+      "updateNotScheduled": false,
       "automerge": false
     }
   ]
