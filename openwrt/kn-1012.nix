@@ -146,6 +146,9 @@ let
   corePkgs = openwrt.mkPackages {
     packages = corePackages;
     downloadsHash = "sha256-n+R2IGeQvTfNrWtNYRbXCl4uX8TGsPke4w4LNUCdIb0=";
+    patches = [
+      ../patches/sdk/gettext-full-incjson-c.patch
+    ];
     extraConfig = ''
       CONFIG_DEVEL=y
       # CONFIG_AUTOREBUILD is not set

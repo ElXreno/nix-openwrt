@@ -1,0 +1,13 @@
+diff --git a/include/host-build.mk b/include/host-build.mk
+index a0419d8..be95cef 100644
+--- a/include/host-build.mk
++++ b/include/host-build.mk
+@@ -105,7 +105,7 @@ HOST_MAKE_VARS = \
+ 	CXXFLAGS="$(HOST_CXXFLAGS)" \
+ 	LDFLAGS="$(HOST_LDFLAGS)"
+ 
+-HOST_MAKE_FLAGS =
++HOST_MAKE_FLAGS = $(if $(filter gettext-full,$(PKG_NAME)),INCJSON_C=-I$(STAGING_DIR_HOST)/include/json-c)
+ 
+ HOST_CONFIGURE_CMD = $(BASH) ./configure
+ 
