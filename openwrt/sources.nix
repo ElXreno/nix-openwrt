@@ -80,4 +80,12 @@ in
     url = "https://osvault.keenetic.net/KN-1012/5.02/KN-1012_draft_5.02.C.1.0-1.bin";
     hash = "sha256-9Szc8k4kjC1Rm0ON/tvS82feOoUZlgUo5vXnSjW10GA=";
   };
+
+  miniupnpdPackage = pkgs.fetchFromGitHub {
+    owner = "openwrt";
+    repo = "packages";
+    rev = "7a1dc99a2ab61bd29b9f9e9a9204f923d619d23e";
+    sparseCheckout = [ "net/miniupnpd" ];
+    hash = "sha256-kB8CalId+98sR3s4xAyTm7FJHRZrvFmk3nHKw26wZQI=";
+  };
 }

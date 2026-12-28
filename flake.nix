@@ -58,6 +58,7 @@
         kn-1012-stock = kn1012.sources.stockRecovery;
         kn-1012-flash = flashKn1012;
         kn-1012-regdb-pkgs = kn1012.regdbPkgs;
+        kn-1012-miniupnpd-pkgs = kn1012.miniupnpdPkgs;
         kn-1012-wifi-pkgs = kn1012.wifiPkgs;
         kn-1012-core-pkgs = kn1012.corePkgs;
         kn-1012-metrics-pkgs = kn1012.metricsPkgs;

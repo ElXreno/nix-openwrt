@@ -201,6 +201,31 @@ let
     '';
   };
 
+  miniupnpdFeed = pkgs.runCommand "miniupnpd-2.3.14-feed" { } ''
+    mkdir -p "$out/net"
+    cp -r "${sources.miniupnpdPackage}/net/miniupnpd" "$out/net/miniupnpd"
+    chmod -R u+w "$out/net/miniupnpd"
+    sed -i \
+      -e 's/^PKG_VERSION:=.*/PKG_VERSION:=2.3.14/' \
+      -e 's/^PKG_RELEASE:=.*/PKG_RELEASE:=99/' \
+      -e 's/^PKG_HASH:=.*/PKG_HASH:=8f17c6a4ac9044dd50c7e37b402d8bcebeba00e6097bfa7912de0148b2f2d7de/' \
+      "$out/net/miniupnpd/Makefile"
+  '';
+
+  miniupnpdPkgs = openwrt.mkPackages {
+    packages = [ "miniupnpd-nftables" ];
+    downloadsHash = "sha256-4B5gN6aPEWn7Cv4sSfwweudXkzngFKS9meY87Mv8eC0=";
+    feed = {
+      name = "miniupnpd";
+      src = miniupnpdFeed;
+    };
+    extraConfig = ''
+      CONFIG_DEVEL=y
+      # CONFIG_AUTOREBUILD is not set
+      CONFIG_LOCALMIRROR="https://sources.cdn.openwrt.org"
+    '';
+  };
+
   imagePackages = [
     "-dnsmasq"
     "-wpad-basic-mbedtls"
@@ -215,6 +240,7 @@ let
     packages = imagePackages;
     extraPackages = [
       regdbPkgs
+      miniupnpdPkgs
       wifiPkgs
       corePkgs
       metricsPkgs
@@ -234,6 +260,7 @@ in
   inherit
     openwrt
     regdbPkgs
+    miniupnpdPkgs
     wifiPkgs
     corePkgs
     metricsPkgs
