@@ -35,6 +35,8 @@ let
     patches = {
       "target/linux/generic/pending-6.18/758-net-sfp-add-quirk-for-ODI-DFP-34X.patch" =
         ../patches/kernel/758-net-sfp-add-quirk-for-ODI-DFP-34X.patch;
+      "target/linux/mediatek/patches-6.18/999-net-ethernet-mtk_ppe_offload-keep-pppoe-push-in-software.patch" =
+        ../patches/kernel/999-net-ethernet-mtk_ppe_offload-keep-pppoe-push-in-software.patch;
     };
     extraConfig = ''
       CONFIG_DEVEL=y
@@ -101,8 +103,6 @@ let
   goPackages = [
     "tailscale"
     "luci-app-tailscale-community"
-    "crowdsec-firewall-bouncer"
-    "luci-app-crowdsec-firewall-bouncer"
   ];
 
   nl80211Patch =
@@ -169,7 +169,7 @@ let
 
   goPkgs = openwrt.mkPackages {
     packages = goPackages;
-    downloadsHash = "sha256-9zuJxUDeLt9V87oZtOMg30dRwege0L50ei+1TV6BlO0=";
+    downloadsHash = "sha256-XcwKM1D2U9hGByXjSyLt+NHwTxsyPZVr07EtSTl6Ryc=";
     extraBuildInputs = [ pkgs.go ];
     extraConfig = ''
       CONFIG_DEVEL=y
