@@ -31,7 +31,7 @@ let
     target = "mediatek";
     subtarget = "filogic";
     profile = "keenetic_kn-1012";
-    downloadsHash = "sha256-N0d2NYO2yTr+GIP4LzVyGjai9VGPI7FaBB2rjySr6sc=";
+    downloadsHash = "sha256-UD44x3AS973t3cJ7wGZG1tzS4D21+IySUrq2DP1UweM=";
     patches = {
       "target/linux/generic/pending-6.18/758-net-sfp-add-quirk-for-ODI-DFP-34X.patch" =
         ../patches/kernel/758-net-sfp-add-quirk-for-ODI-DFP-34X.patch;
@@ -132,7 +132,7 @@ let
 
   wifiPkgs = openwrt.mkPackages {
     packages = wifiPackages;
-    downloadsHash = "sha256-ohSAPyS9bgdWoD0tCw8xiGTfmLAT8xPvpSi9KENrVT8=";
+    downloadsHash = "sha256-bAW2iU+S8M9kkF/OkJmgjMUGkkMRnklDkfK1Fc1XQH8=";
     patches = [
       nl80211Patch
     ];
@@ -145,7 +145,7 @@ let
 
   corePkgs = openwrt.mkPackages {
     packages = corePackages;
-    downloadsHash = "sha256-n+R2IGeQvTfNrWtNYRbXCl4uX8TGsPke4w4LNUCdIb0=";
+    downloadsHash = "sha256-sWIeRut5+QscWqdyTHlMDTXqsksK20vOK9ikbUf+8hM=";
     patches = [
       ../patches/sdk/gettext-full-incjson-c.patch
     ];
@@ -158,7 +158,7 @@ let
 
   metricsPkgs = openwrt.mkPackages {
     packages = metricsPackages;
-    downloadsHash = "sha256-xxv24mqeHIQ3PzlIe6nfs/ijMDwN/KrIdPgglqpakdE=";
+    downloadsHash = "sha256-im3KGAcAhkycMGggXavIgs4l6UAylXR9sxkZkD1mBaY=";
     extraConfig = ''
       CONFIG_DEVEL=y
       # CONFIG_AUTOREBUILD is not set
@@ -169,7 +169,7 @@ let
 
   goPkgs = openwrt.mkPackages {
     packages = goPackages;
-    downloadsHash = "sha256-sNt+XwtV8/PlQPV6BNVIYWVuNlgVsjI9ChyZO9vAKWA=";
+    downloadsHash = "sha256-9zuJxUDeLt9V87oZtOMg30dRwege0L50ei+1TV6BlO0=";
     extraBuildInputs = [ pkgs.go ];
     extraConfig = ''
       CONFIG_DEVEL=y
@@ -189,7 +189,7 @@ let
 
   regdbPkgs = openwrt.mkPackages {
     packages = [ "wireless-regdb" ];
-    downloadsHash = "sha256-8LRv00v7VYWPpSZMLyGpcozi7FueC29lZ3Mv3v7yhuI=";
+    downloadsHash = "sha256-L/Z7+eYKGKzDYoEeS+rwlm6jS931cmYds3XVgF/DPtA=";
     feed = {
       name = "regdb";
       src = regdbFeed;
