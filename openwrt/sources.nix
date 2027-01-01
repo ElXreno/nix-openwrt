@@ -44,15 +44,47 @@ let
         }
       ];
 
-  pinnedFeeds = pkgs.writeText "feeds.conf.default" ''
-    src-git packages https://git.openwrt.org/feed/packages.git^7a1dc99a2ab61bd29b9f9e9a9204f923d619d23e
-    src-git luci https://git.openwrt.org/project/luci.git^a8a8666e904e112cb9300e825948ad9010a4c04b
-    src-git routing https://git.openwrt.org/feed/routing.git^519acc39b13a55272937b13dee6c837c9dba1a8d
-    src-git telephony https://git.openwrt.org/feed/telephony.git^06feffc2c154993f555b43756ef7db6dd7e58225
-  '';
+  feedSpecs = {
+    packages = {
+      url = "https://git.openwrt.org/feed/packages.git";
+      rev = "7a1dc99a2ab61bd29b9f9e9a9204f923d619d23e";
+      hash = "sha256-+8LIoz8jPBaWNLj5sWpw9S1L1QYaZODKa0uNBEem7tU=";
+    };
+    luci = {
+      url = "https://git.openwrt.org/project/luci.git";
+      rev = "a8a8666e904e112cb9300e825948ad9010a4c04b";
+      hash = "sha256-l/chzoKC58mo2nXu2uscAqvb3HOefS3x/3Y7w6SCqaU=";
+    };
+    routing = {
+      url = "https://git.openwrt.org/feed/routing.git";
+      rev = "519acc39b13a55272937b13dee6c837c9dba1a8d";
+      hash = "sha256-e8Jp3/cLZ+aviyFkne5278s9RxFCkrBItbgof859RKo=";
+    };
+    telephony = {
+      url = "https://git.openwrt.org/feed/telephony.git";
+      rev = "06feffc2c154993f555b43756ef7db6dd7e58225";
+      hash = "sha256-xWI2W51JbXZme3np5AEPAHwJofXiF1blpvxJHjPCVlw=";
+    };
+  };
+
+  feeds = builtins.mapAttrs (
+    repo: spec:
+    pkgs.fetchFromGitHub {
+      owner = "openwrt";
+      inherit repo;
+      inherit (spec) rev hash;
+    }
+  ) feedSpecs;
+
+  pinnedFeeds = pkgs.writeText "feeds.conf.default" (
+    pkgs.lib.concatStringsSep "\n" (
+      pkgs.lib.mapAttrsToList (name: spec: "src-git ${name} ${spec.url}^${spec.rev}") feedSpecs
+    )
+    + "\n"
+  );
 in
 {
-  inherit rev;
+  inherit rev feeds;
   version = "snapshot-2026-12-27";
 
   src = pkgs.applyPatches {
@@ -71,21 +103,8 @@ in
     '';
   };
 
-  backports = pkgs.fetchurl {
-    url = "https://github.com/openwrt/backports/releases/download/backports-v7.2/backports-7.2.tar.zst";
-    hash = "sha256-bsdqTLCYi1OCsvxQU2EKVq2pC472paTygHzUM7rblFQ=";
-  };
-
   stockRecovery = pkgs.fetchurl {
     url = "https://osvault.keenetic.net/KN-1012/5.02/KN-1012_draft_5.02.C.1.0-1.bin";
     hash = "sha256-9Szc8k4kjC1Rm0ON/tvS82feOoUZlgUo5vXnSjW10GA=";
-  };
-
-  miniupnpdPackage = pkgs.fetchFromGitHub {
-    owner = "openwrt";
-    repo = "packages";
-    rev = "7a1dc99a2ab61bd29b9f9e9a9204f923d619d23e";
-    sparseCheckout = [ "net/miniupnpd" ];
-    hash = "sha256-kB8CalId+98sR3s4xAyTm7FJHRZrvFmk3nHKw26wZQI=";
   };
 }

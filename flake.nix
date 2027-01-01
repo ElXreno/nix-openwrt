@@ -3,22 +3,14 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nix-openwrt = {
-      url = "github:ayles/nix-openwrt";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
-    {
-      nixpkgs,
-      nix-openwrt,
-      ...
-    }:
+    { nixpkgs, ... }:
     let
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
-      kn1012 = import ./openwrt/kn-1012.nix { inherit pkgs nix-openwrt; };
+      kn1012 = import ./openwrt/kn-1012.nix { inherit pkgs; };
 
       flashKn1012 = pkgs.writeShellApplication {
         name = "flash-kn-1012";
@@ -57,12 +49,11 @@
         kn-1012-tftp = kn1012.tftp;
         kn-1012-stock = kn1012.sources.stockRecovery;
         kn-1012-flash = flashKn1012;
-        kn-1012-regdb-pkgs = kn1012.regdbPkgs;
-        kn-1012-miniupnpd-pkgs = kn1012.miniupnpdPkgs;
-        kn-1012-wifi-pkgs = kn1012.wifiPkgs;
-        kn-1012-core-pkgs = kn1012.corePkgs;
-        kn-1012-metrics-pkgs = kn1012.metricsPkgs;
-        kn-1012-go-pkgs = kn1012.goPkgs;
+        kn-1012-toolchain = kn1012.openwrt.toolchain;
+        kn-1012-base = kn1012.openwrt.base;
+        kn-1012-sdk-metadata = kn1012.openwrt.sdkMetadata;
+        kn-1012-pkgs = kn1012.openwrt.allPackagesBundle;
+        kn-1012-gen-lock = kn1012.openwrt.genLock;
       };
 
       apps.${system} = {
@@ -70,6 +61,11 @@
           type = "app";
           program = "${flashKn1012}/bin/flash-kn-1012";
           meta.description = "Serve KN-1012 OpenWrt or stock KeeneticOS recovery image over TFTP";
+        };
+        gen-lock = {
+          type = "app";
+          program = "${kn1012.openwrt.genLock}/bin/openwrt-gen-lock";
+          meta.description = "Generate openwrt/lock.json from OpenWrt Makefiles";
         };
       };
 

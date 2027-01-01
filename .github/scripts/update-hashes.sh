@@ -20,10 +20,25 @@ replace_github_src_hash() {
   mv "$tmp/out.nix" "$file"
 }
 
-replace_block_field() {
-  local file=$1 block=$2 field=$3 new_val=$4
-  awk -v block="$block" -v field="$field" -v new_val="$new_val" '
-    $0 ~ "^  " block " =" { in_block = 1 }
+replace_feed_hash() {
+  local file=$1 feed=$2 new_hash=$3
+  awk -v feed="$feed" -v new_hash="$new_hash" '
+    $0 ~ "^    " feed " = \\{" { in_block = 1 }
+    in_block && !done && /hash = "sha256-/ {
+      sub(/hash = "sha256-[^"]*";/, "hash = \"" new_hash "\";")
+      done = 1
+      in_block = 0
+    }
+    { print }
+    END { if (!done) exit 1 }
+  ' "$file" > "$tmp/out.nix"
+  mv "$tmp/out.nix" "$file"
+}
+
+replace_override_field() {
+  local file=$1 node=$2 field=$3 new_val=$4
+  awk -v node="$node" -v field="$field" -v new_val="$new_val" '
+    index($0, "\"" node "\" = {") { in_block = 1 }
     in_block && !done && index($0, field " = \"") {
       sub(field " = \"[^\"]*\";", field " = \"" new_val "\";")
       done = 1
@@ -36,7 +51,7 @@ replace_block_field() {
 }
 
 update_sources_metadata() {
-  local rev cur_short rcount ts day prefetch src_hash src_path bp_ver bp_hex bp_sri cur_bp_ver
+  local rev cur_short rcount ts day prefetch src_hash
   rev=$(sed -n 's/^  rev = "\([0-9a-f]\{40\}\)";/\1/p' openwrt/sources.nix)
   if [ -z "$rev" ]; then
     echo "Could not read rev from openwrt/sources.nix" >&2
@@ -64,71 +79,58 @@ update_sources_metadata() {
   prefetch=$(nix store prefetch-file --unpack --json \
     "https://github.com/openwrt/openwrt/archive/${rev}.tar.gz")
   src_hash=$(jq -er '.hash' <<< "$prefetch")
-  src_path=$(jq -er '.storePath' <<< "$prefetch")
   replace_github_src_hash openwrt/sources.nix "$src_hash"
   echo "sources.nix: r${rcount}-${rev:0:10} (${day}, ${ts}) ${src_hash}"
+}
 
-  if [ -f "$src_path/package/kernel/mac80211/Makefile" ]; then
-    bp_ver=$(sed -n 's/^PKG_SOURCE_VERSION:=\(.*\)/\1/p' "$src_path/package/kernel/mac80211/Makefile" | head -n1)
-    bp_hex=$(sed -n 's/^PKG_HASH:=\(.*\)/\1/p' "$src_path/package/kernel/mac80211/Makefile" | head -n1)
-    cur_bp_ver=$(sed -n 's|.*backports-\([^/]*\)\.tar\.zst.*|\1|p' openwrt/sources.nix | head -n1)
-    if [ -n "$bp_ver" ] && [ -n "$bp_hex" ] && [ "$bp_ver" != "$cur_bp_ver" ]; then
-      bp_sri=$(nix hash convert --hash-algo sha256 --to sri "$bp_hex")
-      replace_block_field openwrt/sources.nix backports url \
-        "https://github.com/openwrt/backports/releases/download/backports-v${bp_ver}/backports-${bp_ver}.tar.zst"
-      replace_block_field openwrt/sources.nix backports hash "$bp_sri"
-      sed -i "s|backports-${cur_bp_ver}|backports-${bp_ver}|g" openwrt/kn-1012.nix
-      echo "backports: ${cur_bp_ver} -> ${bp_ver} (${bp_sri})"
+update_feed_hashes() {
+  local feed rev cur_hash prefetch new_hash
+  for feed in packages luci routing telephony; do
+    rev=$(awk -v f="$feed" '
+      $0 ~ "^    " f " = \\{" { in_b = 1 }
+      in_b && /rev = "/ { gsub(/^.*rev = "|";.*$/, ""); print; exit }
+    ' openwrt/sources.nix)
+    cur_hash=$(awk -v f="$feed" '
+      $0 ~ "^    " f " = \\{" { in_b = 1 }
+      in_b && /hash = "/ { gsub(/^.*hash = "|";.*$/, ""); print; exit }
+    ' openwrt/sources.nix)
+    if [ -z "$rev" ]; then
+      echo "Could not read rev for feed ${feed}" >&2
+      exit 1
     fi
-  fi
+    prefetch=$(nix store prefetch-file --unpack --json \
+      "https://github.com/openwrt/${feed}/archive/${rev}.tar.gz")
+    new_hash=$(jq -er '.hash' <<< "$prefetch")
+    if [ "$new_hash" != "$cur_hash" ]; then
+      replace_feed_hash openwrt/sources.nix "$feed" "$new_hash"
+      echo "feed ${feed}: ${new_hash}"
+    else
+      echo "feed ${feed}: unchanged"
+    fi
+  done
 }
 
-sync_fod_hash() {
-  local block=$1 fod_drv=$2 out_log got
-  out_log=$(mktemp "$tmp/fod.XXXXXX")
-  if nix build --no-link "${fod_drv}^out" > "$out_log" 2>&1; then
-    echo "${block}: unchanged"
-    return 0
-  fi
-  got=$(sed -n 's/^[[:space:]]*got:[[:space:]]*\(sha256-[A-Za-z0-9+/=]*\).*/\1/p' "$out_log" | head -n1)
-  if [ -z "$got" ]; then
-    cat "$out_log" >&2
-    return 1
-  fi
-  replace_block_field openwrt/kn-1012.nix "$block" downloadsHash "$got"
-  echo "${block}: ${got}"
-}
-
-base_build_drv() {
-  local img_drv
-  img_drv=$(nix eval --no-write-lock-file --raw '.#packages.x86_64-linux.kn-1012.drvPath')
-  nix-store -q --references "$img_drv" | grep 'openwrt-build-' | head -n1
+sync_go_mod_hashes() {
+  local node drv out_log got
+  mapfile -t go_nodes < <(jq -r '.packages | to_entries[] | select(.value.isGo) | .key' openwrt/lock.json)
+  for node in "${go_nodes[@]}"; do
+    drv=$(nix eval --no-write-lock-file --raw ".#lib.kn-1012.openwrt.packageDrvs.\"${node}\".goVendor.drvPath")
+    out_log=$(mktemp "$tmp/gomod.XXXXXX")
+    if nix build --no-link "${drv}^out" > "$out_log" 2>&1; then
+      echo "goModHash ${node}: unchanged"
+      continue
+    fi
+    got=$(sed -n 's/^[[:space:]]*got:[[:space:]]*\(sha256-[A-Za-z0-9+/=]*\).*/\1/p' "$out_log" | head -n1)
+    if [ -z "$got" ]; then
+      cat "$out_log" >&2
+      return 1
+    fi
+    replace_override_field openwrt/kn-1012.nix "$node" goModHash "$got"
+    echo "goModHash ${node}: ${got}"
+  done
 }
 
 update_sources_metadata
-
-bdrv=$(base_build_drv)
-if ! nix build --no-link --max-jobs 0 "${bdrv}^out" > /dev/null 2>&1; then
-  base_dl_drv=$(nix-store -q --references "$bdrv" | grep 'openwrt-downloads-' | head -n1)
-  sync_fod_hash openwrt "$base_dl_drv"
-  bdrv=$(base_build_drv)
-  base_out=$(nix build -L --no-link --print-out-paths "${bdrv}^out")
-  if [ -n "${CACHIX_AUTH_TOKEN:-}" ]; then
-    cachix push elxreno "$base_out"
-  fi
-else
-  echo "openwrt: cached"
-fi
-
-for entry in regdb:regdbPkgs wifi:wifiPkgs core:corePkgs metrics:metricsPkgs go:goPkgs; do
-  bucket=${entry%%:*}
-  block=${entry##*:}
-  attr=".#packages.x86_64-linux.kn-1012-${bucket}-pkgs"
-  if nix build --no-link --max-jobs 0 "${attr}^out" > /dev/null 2>&1; then
-    echo "${block}: cached"
-    continue
-  fi
-  pkg_drv=$(nix eval --no-write-lock-file --raw "${attr}.drvPath")
-  sdk_dl_drv=$(nix-store -q --references "$pkg_drv" | grep 'openwrt-sdk-downloads-' | head -n1)
-  sync_fod_hash "$block" "$sdk_dl_drv"
-done
+update_feed_hashes
+nix run --no-write-lock-file .#gen-lock -- openwrt/lock.json
+sync_go_mod_hashes

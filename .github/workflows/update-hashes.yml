@@ -76,7 +76,7 @@ jobs:
         id: commit
         if: steps.changes.outputs.run == 'true'
         run: |
-          git add openwrt/sources.nix openwrt/kn-1012.nix
+          git add openwrt/sources.nix openwrt/kn-1012.nix openwrt/lock.json
           if git diff --cached --quiet; then
             echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
             if [[ "${{ github.ref }}" == refs/heads/renovate/* ]]; then

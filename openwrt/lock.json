@@ -1,0 +1,3930 @@
+{
+  "toolchainDownloads": [
+    {
+      "file": "ELFkickers-3.2.tar.gz",
+      "sha256": "9b81e6c53e0c94fc198d9882eb737156f36d565152dc32118897c77b06a2687c",
+      "urls": [
+        "https://www.muppetlabs.com/~breadbox/pub/software/ELFkickers-3.2.tar.gz",
+        "https://sources.cdn.openwrt.org/ELFkickers-3.2.tar.gz",
+        "https://sources.openwrt.org/ELFkickers-3.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/ELFkickers-3.2.tar.gz"
+      ]
+    },
+    {
+      "file": "autoconf-2.72.tar.xz",
+      "sha256": "ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a",
+      "urls": [
+        "mirror://gnu/autoconf/autoconf-2.72.tar.xz",
+        "https://sources.cdn.openwrt.org/autoconf-2.72.tar.xz",
+        "https://sources.openwrt.org/autoconf-2.72.tar.xz",
+        "https://mirror2.openwrt.org/sources/autoconf-2.72.tar.xz"
+      ]
+    },
+    {
+      "file": "autoconf-archive-2023.02.20.tar.xz",
+      "sha256": "71d4048479ae28f1f5794619c3d72df9c01df49b1c628ef85fde37596dc31a33",
+      "urls": [
+        "mirror://gnu/autoconf-archive/autoconf-archive-2023.02.20.tar.xz",
+        "https://sources.cdn.openwrt.org/autoconf-archive-2023.02.20.tar.xz",
+        "https://sources.openwrt.org/autoconf-archive-2023.02.20.tar.xz",
+        "https://mirror2.openwrt.org/sources/autoconf-archive-2023.02.20.tar.xz"
+      ]
+    },
+    {
+      "file": "automake-1.18.1.tar.gz",
+      "sha256": "63e585246d0fc8772dffdee0724f2f988146d1a3f1c756a3dc5cfbefa3c01915",
+      "urls": [
+        "mirror://gnu/automake/automake-1.18.1.tar.gz",
+        "https://sources.cdn.openwrt.org/automake-1.18.1.tar.gz",
+        "https://sources.openwrt.org/automake-1.18.1.tar.gz",
+        "https://mirror2.openwrt.org/sources/automake-1.18.1.tar.gz"
+      ]
+    },
+    {
+      "file": "b43-tools-0~36284a57.tar.zst",
+      "sha256": "0827f9207bd494b011b073c5905759541d0dfe6ddf20b056cca3c88986a1fdf7",
+      "urls": [
+        "https://sources.cdn.openwrt.org/b43-tools-0~36284a57.tar.zst",
+        "https://sources.openwrt.org/b43-tools-0~36284a57.tar.zst",
+        "https://mirror2.openwrt.org/sources/b43-tools-0~36284a57.tar.zst"
+      ]
+    },
+    {
+      "file": "bc-1.08.2.tar.gz",
+      "sha256": "ae470fec429775653e042015edc928d07c8c3b2fc59765172a330d3d87785f86",
+      "urls": [
+        "mirror://gnu/bc/bc-1.08.2.tar.gz",
+        "https://sources.cdn.openwrt.org/bc-1.08.2.tar.gz",
+        "https://sources.openwrt.org/bc-1.08.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/bc-1.08.2.tar.gz"
+      ]
+    },
+    {
+      "file": "binutils-2.46.1.tar.xz",
+      "sha256": "e127a709cba24c76de8936cb7083dd768f28cd37eb010492e2f19b71eb1294e4",
+      "urls": [
+        "mirror://gnu/binutils/binutils-2.46.1.tar.xz",
+        "https://sources.cdn.openwrt.org/binutils-2.46.1.tar.xz",
+        "https://sources.openwrt.org/binutils-2.46.1.tar.xz",
+        "https://mirror2.openwrt.org/sources/binutils-2.46.1.tar.xz"
+      ]
+    },
+    {
+      "file": "bison-3.8.2.tar.gz",
+      "sha256": "06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb",
+      "urls": [
+        "mirror://gnu/bison/bison-3.8.2.tar.gz",
+        "https://sources.cdn.openwrt.org/bison-3.8.2.tar.gz",
+        "https://sources.openwrt.org/bison-3.8.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/bison-3.8.2.tar.gz"
+      ]
+    },
+    {
+      "file": "bzip2-1.0.8.tar.gz",
+      "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+      "urls": [
+        "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+        "https://sources.cdn.openwrt.org/bzip2-1.0.8.tar.gz",
+        "https://sources.openwrt.org/bzip2-1.0.8.tar.gz",
+        "https://mirror2.openwrt.org/sources/bzip2-1.0.8.tar.gz"
+      ]
+    },
+    {
+      "file": "ccache-4.14.2.tar.gz",
+      "sha256": "35921f80a93d6453a874525f2e4bd97264c46ddc349d87aacc1032cde4dd2924",
+      "urls": [
+        "https://github.com/ccache/ccache/releases/download/v4.14.2/ccache-4.14.2.tar.gz",
+        "https://sources.cdn.openwrt.org/ccache-4.14.2.tar.gz",
+        "https://sources.openwrt.org/ccache-4.14.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/ccache-4.14.2.tar.gz"
+      ]
+    },
+    {
+      "file": "cmake-4.5.2.tar.gz",
+      "sha256": "643d30d1e939eaf827a9a8c4f1ec3ff67c2f6df9f8b90dc523f2c37eb545a2a7",
+      "urls": [
+        "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2.tar.gz",
+        "https://cmake.org/files/v4.5/cmake-4.5.2.tar.gz",
+        "https://sources.cdn.openwrt.org/cmake-4.5.2.tar.gz",
+        "https://sources.openwrt.org/cmake-4.5.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/cmake-4.5.2.tar.gz"
+      ]
+    },
+    {
+      "file": "coreutils-9.6.tar.gz",
+      "sha256": "2bec616375002c92c1ed5ead32a092b174fe44c14bc736d32e5961053b821d84",
+      "urls": [
+        "mirror://gnu/coreutils/coreutils-9.6.tar.gz",
+        "https://sources.cdn.openwrt.org/coreutils-9.6.tar.gz",
+        "https://sources.openwrt.org/coreutils-9.6.tar.gz",
+        "https://mirror2.openwrt.org/sources/coreutils-9.6.tar.gz"
+      ]
+    },
+    {
+      "file": "cpio-2.15.tar.bz2",
+      "sha256": "937610b97c329a1ec9268553fb780037bcfff0dcffe9725ebc4fd9c1aa9075db",
+      "urls": [
+        "mirror://gnu/cpio/cpio-2.15.tar.bz2",
+        "https://sources.cdn.openwrt.org/cpio-2.15.tar.bz2",
+        "https://sources.openwrt.org/cpio-2.15.tar.bz2",
+        "https://mirror2.openwrt.org/sources/cpio-2.15.tar.bz2"
+      ]
+    },
+    {
+      "file": "dosfstools-4.2.tar.gz",
+      "sha256": "64926eebf90092dca21b14259a5301b7b98e7b1943e8a201c7d726084809b527",
+      "urls": [
+        "https://github.com/dosfstools/dosfstools/releases/download/v4.2/dosfstools-4.2.tar.gz",
+        "https://fossies.org/linux/misc/dosfstools-4.2.tar.gz",
+        "https://sources.cdn.openwrt.org/dosfstools-4.2.tar.gz",
+        "https://sources.openwrt.org/dosfstools-4.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/dosfstools-4.2.tar.gz"
+      ]
+    },
+    {
+      "file": "e2fsprogs-1.47.4.tar.xz",
+      "sha256": "fd5bf388cbdbe006a3d3b318d983b2948382440acc85a87f1e7d108653e8db0b",
+      "urls": [
+        "mirror://kernel/linux/kernel/people/tytso/e2fsprogs/v1.47.4/e2fsprogs-1.47.4.tar.xz",
+        "https://sources.cdn.openwrt.org/e2fsprogs-1.47.4.tar.xz",
+        "https://sources.openwrt.org/e2fsprogs-1.47.4.tar.xz",
+        "https://mirror2.openwrt.org/sources/e2fsprogs-1.47.4.tar.xz"
+      ]
+    },
+    {
+      "file": "elfutils-0.197.tar.bz2",
+      "sha256": "1fdf525f22dcf796d99a99ba3ea00a1f7b1ae5421bc62e8443a708920b99b904",
+      "urls": [
+        "https://sourceware.org/elfutils/ftp/0.197/elfutils-0.197.tar.bz2",
+        "https://sources.cdn.openwrt.org/elfutils-0.197.tar.bz2",
+        "https://sources.openwrt.org/elfutils-0.197.tar.bz2",
+        "https://mirror2.openwrt.org/sources/elfutils-0.197.tar.bz2"
+      ]
+    },
+    {
+      "file": "erofs-utils-1.9.4.tar.zst",
+      "sha256": "322cc1862aed67a511519c5c82140b44b2f67de74e5e0ff5204312ec54e858b4",
+      "urls": [
+        "https://sources.cdn.openwrt.org/erofs-utils-1.9.4.tar.zst",
+        "https://sources.openwrt.org/erofs-utils-1.9.4.tar.zst",
+        "https://mirror2.openwrt.org/sources/erofs-utils-1.9.4.tar.zst"
+      ]
+    },
+    {
+      "file": "expat-2.11.0.tar.gz",
+      "sha256": "b3e3fcbb629e4d357a9cc0af5b146b85959bcf1cefe87e529d2c0a9234be737f",
+      "urls": [
+        "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.gz",
+        "https://sources.cdn.openwrt.org/expat-2.11.0.tar.gz",
+        "https://sources.openwrt.org/expat-2.11.0.tar.gz",
+        "https://mirror2.openwrt.org/sources/expat-2.11.0.tar.gz"
+      ]
+    },
+    {
+      "file": "fakeroot_2.1.4.orig.tar.xz",
+      "sha256": "0822bd5a9f0cf19d2ba0546b88b0432d4d3d9917db62c57b74044ccadba06e49",
+      "urls": [
+        "mirror://debian/pool/main/f/fakeroot/fakeroot_2.1.4.orig.tar.xz",
+        "https://sources.cdn.openwrt.org/fakeroot_2.1.4.orig.tar.xz",
+        "https://sources.openwrt.org/fakeroot_2.1.4.orig.tar.xz",
+        "https://mirror2.openwrt.org/sources/fakeroot_2.1.4.orig.tar.xz"
+      ]
+    },
+    {
+      "file": "findutils-4.10.0.tar.xz",
+      "sha256": "1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5",
+      "urls": [
+        "mirror://gnu/findutils/findutils-4.10.0.tar.xz",
+        "https://sources.cdn.openwrt.org/findutils-4.10.0.tar.xz",
+        "https://sources.openwrt.org/findutils-4.10.0.tar.xz",
+        "https://mirror2.openwrt.org/sources/findutils-4.10.0.tar.xz"
+      ]
+    },
+    {
+      "file": "firmware-utils-2026.12.14~ee373272.tar.zst",
+      "sha256": "832624d65e29bfe7fa8d2740cd7aecefb24933f9c278ac5d80488c2142fa4543",
+      "urls": [
+        "https://sources.cdn.openwrt.org/firmware-utils-2026.12.14~ee373272.tar.zst",
+        "https://sources.openwrt.org/firmware-utils-2026.12.14~ee373272.tar.zst",
+        "https://mirror2.openwrt.org/sources/firmware-utils-2026.12.14~ee373272.tar.zst"
+      ]
+    },
+    {
+      "file": "flex-2.6.4.tar.gz",
+      "sha256": "e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995",
+      "urls": [
+        "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz",
+        "https://sources.cdn.openwrt.org/flex-2.6.4.tar.gz",
+        "https://sources.openwrt.org/flex-2.6.4.tar.gz",
+        "https://mirror2.openwrt.org/sources/flex-2.6.4.tar.gz"
+      ]
+    },
+    {
+      "file": "fortify-headers-1.1.tar.zst",
+      "sha256": "f2ce18b031aecbf43d18142941ece7c90691a8b4e96fbb1d5af94f24e5572dad",
+      "urls": [
+        "https://sources.cdn.openwrt.org/fortify-headers-1.1.tar.zst",
+        "https://sources.openwrt.org/fortify-headers-1.1.tar.zst",
+        "https://mirror2.openwrt.org/sources/fortify-headers-1.1.tar.zst"
+      ]
+    },
+    {
+      "file": "gcc-15.3.0.tar.xz",
+      "sha256": "fa59c1beef8995f27c4d71c1df227587189315d3e6faff1bb4306e61b0c530eb",
+      "urls": [
+        "mirror://gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+        "https://sources.cdn.openwrt.org/gcc-15.3.0.tar.xz",
+        "https://sources.openwrt.org/gcc-15.3.0.tar.xz",
+        "https://mirror2.openwrt.org/sources/gcc-15.3.0.tar.xz"
+      ]
+    },
+    {
+      "file": "gengetopt-2.23.tar.xz",
+      "sha256": "b941aec9011864978dd7fdeb052b1943535824169d2aa2b0e7eae9ab807584ac",
+      "urls": [
+        "mirror://gnu/gengetopt/gengetopt-2.23.tar.xz",
+        "https://sources.cdn.openwrt.org/gengetopt-2.23.tar.xz",
+        "https://sources.openwrt.org/gengetopt-2.23.tar.xz",
+        "https://mirror2.openwrt.org/sources/gengetopt-2.23.tar.xz"
+      ]
+    },
+    {
+      "file": "gmp-6.3.0.tar.gz",
+      "sha256": "e56fd59d76810932a0555aa15a14b61c16bed66110d3c75cc2ac49ddaa9ab24c",
+      "urls": [
+        "mirror://gnu/gmp/gmp-6.3.0.tar.gz",
+        "https://sources.cdn.openwrt.org/gmp-6.3.0.tar.gz",
+        "https://sources.openwrt.org/gmp-6.3.0.tar.gz",
+        "https://mirror2.openwrt.org/sources/gmp-6.3.0.tar.gz"
+      ]
+    },
+    {
+      "file": "gnulib-2026.07.04~b22f5a30.tar.zst",
+      "sha256": "d1423a784794e3e08bd03b397544821ece257aa748566386bd97219d1edf98d5",
+      "urls": [
+        "https://sources.cdn.openwrt.org/gnulib-2026.07.04~b22f5a30.tar.zst",
+        "https://sources.openwrt.org/gnulib-2026.07.04~b22f5a30.tar.zst",
+        "https://mirror2.openwrt.org/sources/gnulib-2026.07.04~b22f5a30.tar.zst"
+      ]
+    },
+    {
+      "file": "libdeflate-1.27.tar.gz",
+      "sha256": "fd87458fadf2cbac51d66762c81f41ed7c7a2bb42047f3c4e6cb74675bae9c72",
+      "urls": [
+        "https://github.com/ebiggers/libdeflate/releases/download/v1.27/libdeflate-1.27.tar.gz",
+        "https://sources.cdn.openwrt.org/libdeflate-1.27.tar.gz",
+        "https://sources.openwrt.org/libdeflate-1.27.tar.gz",
+        "https://mirror2.openwrt.org/sources/libdeflate-1.27.tar.gz"
+      ]
+    },
+    {
+      "file": "libressl-4.2.3.tar.gz",
+      "sha256": "4063e659bc79573146d0faab01ad28762f5141acdc39df29247fc255aadf187c",
+      "urls": [
+        "https://mirror.ox.ac.uk/pub/OpenBSD/LibreSSL/libressl-4.2.3.tar.gz",
+        "https://ftp.jaist.ac.jp/pub/OpenBSD/LibreSSL/libressl-4.2.3.tar.gz",
+        "https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-4.2.3.tar.gz",
+        "https://sources.cdn.openwrt.org/libressl-4.2.3.tar.gz",
+        "https://sources.openwrt.org/libressl-4.2.3.tar.gz",
+        "https://mirror2.openwrt.org/sources/libressl-4.2.3.tar.gz"
+      ]
+    },
+    {
+      "file": "libtool-2.6.2.tar.gz",
+      "sha256": "24adb3aa9ae035c70faba344af57d73215eb89281045af6c7ccd307751f8b0bf",
+      "urls": [
+        "mirror://gnu/libtool/libtool-2.6.2.tar.gz",
+        "https://sources.cdn.openwrt.org/libtool-2.6.2.tar.gz",
+        "https://sources.openwrt.org/libtool-2.6.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/libtool-2.6.2.tar.gz"
+      ]
+    },
+    {
+      "file": "linux-6.18.68.tar.xz",
+      "sha256": "9d7f704852de64d324b3583de3c639762895dfb4a00ef788a7109ac6591e340b",
+      "urls": [
+        "mirror://kernel/linux/kernel/v6.x/linux-6.18.68.tar.xz",
+        "mirror://kernel/linux/kernel/v6.x/longterm/v6.18/linux-6.18.68.tar.xz",
+        "https://sources.cdn.openwrt.org/linux-6.18.68.tar.xz",
+        "https://sources.openwrt.org/linux-6.18.68.tar.xz",
+        "https://mirror2.openwrt.org/sources/linux-6.18.68.tar.xz"
+      ]
+    },
+    {
+      "file": "lz4-1.10.0.tar.zst",
+      "sha256": "b168683fbeee4182f6f64bc216ad23f3b94edefbca9b8792dcd99ecd0a49f20f",
+      "urls": [
+        "https://sources.cdn.openwrt.org/lz4-1.10.0.tar.zst",
+        "https://sources.openwrt.org/lz4-1.10.0.tar.zst",
+        "https://mirror2.openwrt.org/sources/lz4-1.10.0.tar.zst"
+      ]
+    },
+    {
+      "file": "lzma-4.65.tar.bz2",
+      "sha256": "dcbdb5f4843eff638e4a5e8be0e2486a3c5483df73c70823618db8e66f609ec2",
+      "urls": [
+        "https://sources.cdn.openwrt.org/lzma-4.65.tar.bz2",
+        "https://sources.openwrt.org/lzma-4.65.tar.bz2",
+        "https://mirror2.openwrt.org/sources/lzma-4.65.tar.bz2"
+      ]
+    },
+    {
+      "file": "lzo-2.10.tar.gz",
+      "sha256": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072",
+      "urls": [
+        "https://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz",
+        "https://sources.cdn.openwrt.org/lzo-2.10.tar.gz",
+        "https://sources.openwrt.org/lzo-2.10.tar.gz",
+        "https://mirror2.openwrt.org/sources/lzo-2.10.tar.gz"
+      ]
+    },
+    {
+      "file": "lzop-1.04.tar.gz",
+      "sha256": "7e72b62a8a60aff5200a047eea0773a8fb205caf7acbe1774d95147f305a2f41",
+      "urls": [
+        "https://www.lzop.org/download/lzop-1.04.tar.gz",
+        "https://sources.cdn.openwrt.org/lzop-1.04.tar.gz",
+        "https://sources.openwrt.org/lzop-1.04.tar.gz",
+        "https://mirror2.openwrt.org/sources/lzop-1.04.tar.gz"
+      ]
+    },
+    {
+      "file": "m4-1.4.21.tar.gz",
+      "sha256": "38ae59f7a30bf9c108193cc5c25fbb06014f21e230c7ede2eff614f7b7c37ed8",
+      "urls": [
+        "mirror://gnu/m4/m4-1.4.21.tar.gz",
+        "https://sources.cdn.openwrt.org/m4-1.4.21.tar.gz",
+        "https://sources.openwrt.org/m4-1.4.21.tar.gz",
+        "https://mirror2.openwrt.org/sources/m4-1.4.21.tar.gz"
+      ]
+    },
+    {
+      "file": "make-ext4fs-2025.05.02~13767a96.tar.zst",
+      "sha256": "4fc8c5c2a550a3978648411d4bff83730c580b6e54194826461830299b21b680",
+      "urls": [
+        "https://sources.cdn.openwrt.org/make-ext4fs-2025.05.02~13767a96.tar.zst",
+        "https://sources.openwrt.org/make-ext4fs-2025.05.02~13767a96.tar.zst",
+        "https://mirror2.openwrt.org/sources/make-ext4fs-2025.05.02~13767a96.tar.zst"
+      ]
+    },
+    {
+      "file": "meson-1.11.2.tar.gz",
+      "sha256": "698feae069cef3ecd4d7aaf281d7df359bdfcf555a9a1564383d3b913fa8a736",
+      "urls": [
+        "https://github.com/mesonbuild/meson/releases/download/1.11.2/meson-1.11.2.tar.gz",
+        "https://sources.cdn.openwrt.org/meson-1.11.2.tar.gz",
+        "https://sources.openwrt.org/meson-1.11.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/meson-1.11.2.tar.gz"
+      ]
+    },
+    {
+      "file": "mklibs_0.1.45.tar.xz",
+      "sha256": "dd92a904b3942566f713fe536cd77dd1a5cfc62243c0e0bc6bb5d866e37422f3",
+      "urls": [
+        "mirror://debian/pool/main/m/mklibs/mklibs_0.1.45.tar.xz",
+        "https://sources.cdn.openwrt.org/mklibs_0.1.45.tar.xz",
+        "https://sources.openwrt.org/mklibs_0.1.45.tar.xz",
+        "https://mirror2.openwrt.org/sources/mklibs_0.1.45.tar.xz"
+      ]
+    },
+    {
+      "file": "mpc-1.4.1.tar.xz",
+      "sha256": "91204cd32f164bd3b7c992d4a6a8ce6519511aadab30f78b6982d0bf8d73e931",
+      "urls": [
+        "mirror://gnu/mpc/mpc-1.4.1.tar.xz",
+        "https://sources.cdn.openwrt.org/mpc-1.4.1.tar.xz",
+        "https://sources.openwrt.org/mpc-1.4.1.tar.xz",
+        "https://mirror2.openwrt.org/sources/mpc-1.4.1.tar.xz"
+      ]
+    },
+    {
+      "file": "mpfr-4.2.2.tar.gz",
+      "sha256": "826cbb24610bd193f36fde172233fb8c009f3f5c2ad99f644d0dea2e16a20e42",
+      "urls": [
+        "mirror://gnu/mpfr/mpfr-4.2.2.tar.gz",
+        "https://www.mpfr.org/mpfr-4.2.2/mpfr-4.2.2.tar.gz",
+        "https://sources.cdn.openwrt.org/mpfr-4.2.2.tar.gz",
+        "https://sources.openwrt.org/mpfr-4.2.2.tar.gz",
+        "https://mirror2.openwrt.org/sources/mpfr-4.2.2.tar.gz"
+      ]
+    },
+    {
+      "file": "mtd-utils-2.3.1.tar.bz2",
+      "sha256": "03d9dc58ad10ea3549d9528f6b17a44d8944e18e96c0f31474f9f977078b83dc",
+      "urls": [
+        "https://infraroot.at/pub/mtd/mtd-utils-2.3.1.tar.bz2",
+        "https://sources.cdn.openwrt.org/mtd-utils-2.3.1.tar.bz2",
+        "https://sources.openwrt.org/mtd-utils-2.3.1.tar.bz2",
+        "https://mirror2.openwrt.org/sources/mtd-utils-2.3.1.tar.bz2"
+      ]
+    },
+    {
+      "file": "mtools-4.0.49.tar.bz2",
+      "sha256": "6fe5193583d6e7c59da75e63d7234f76c0b07caf33b103894f46f66a871ffc9f",
+      "urls": [
+        "mirror://gnu/mtools/mtools-4.0.49.tar.bz2",
+        "https://sources.cdn.openwrt.org/mtools-4.0.49.tar.bz2",
+        "https://sources.openwrt.org/mtools-4.0.49.tar.bz2",
+        "https://mirror2.openwrt.org/sources/mtools-4.0.49.tar.bz2"
+      ]
+    },
+    {
+      "file": "musl-1.2.6.tar.gz",
+      "sha256": "d585fd3b613c66151fc3249e8ed44f77020cb5e6c1e635a616d3f9f82460512a",
+      "urls": [
+        "https://musl.libc.org/releases/musl-1.2.6.tar.gz",
+        "https://sources.cdn.openwrt.org/musl-1.2.6.tar.gz",
+        "https://sources.openwrt.org/musl-1.2.6.tar.gz",
+        "https://mirror2.openwrt.org/sources/musl-1.2.6.tar.gz"
+      ]
+    },
+    {
+      "file": "ninja-1.13.2.tar.zst",
+      "sha256": "592d95e3529d65bddd65a6f6ee831a762e3d7959d4ef64cd5f7e97c1becd2020",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ninja-1.13.2.tar.zst",
+        "https://sources.openwrt.org/ninja-1.13.2.tar.zst",
+        "https://mirror2.openwrt.org/sources/ninja-1.13.2.tar.zst"
+      ]
+    },
+    {
+      "file": "patch-2.8.1.tar.gz",
+      "sha256": "0f7b43c7ea450c5d3e9eaf8301177628bc0171d580b2bd6a72822409767144ff",
+      "urls": [
+        "mirror://gnu/patch/patch-2.8.1.tar.gz",
+        "https://sources.cdn.openwrt.org/patch-2.8.1.tar.gz",
+        "https://sources.openwrt.org/patch-2.8.1.tar.gz",
+        "https://mirror2.openwrt.org/sources/patch-2.8.1.tar.gz"
+      ]
+    },
+    {
+      "file": "patchelf-0.19.3.tar.bz2",
+      "sha256": "20dbe23e9dbc4ad769078a867ad002c04297a069ff93c95fb72242dd55d4dd6f",
+      "urls": [
+        "https://github.com/NixOS/patchelf/releases/download/0.19.3/patchelf-0.19.3.tar.bz2",
+        "https://sources.cdn.openwrt.org/patchelf-0.19.3.tar.bz2",
+        "https://sources.openwrt.org/patchelf-0.19.3.tar.bz2",
+        "https://mirror2.openwrt.org/sources/patchelf-0.19.3.tar.bz2"
+      ]
+    },
+    {
+      "file": "pkgconf-2.5.1.tar.gz",
+      "sha256": "ab89d59810d9cad5dfcd508f25efab8ea0b1c8e7bad91c2b6351f13e6a5940d8",
+      "urls": [
+        "https://distfiles.dereferenced.org/pkgconf/pkgconf-2.5.1.tar.gz",
+        "https://sources.cdn.openwrt.org/pkgconf-2.5.1.tar.gz",
+        "https://sources.openwrt.org/pkgconf-2.5.1.tar.gz",
+        "https://mirror2.openwrt.org/sources/pkgconf-2.5.1.tar.gz"
+      ]
+    },
+    {
+      "file": "quilt-0.69.tar.gz",
+      "sha256": "555ddffde22da3c86d1caf5a9c1fb8a152ac2b84730437bd39cc08849c9f4852",
+      "urls": [
+        "mirror://savannah/quilt/quilt-0.69.tar.gz",
+        "https://sources.cdn.openwrt.org/quilt-0.69.tar.gz",
+        "https://sources.openwrt.org/quilt-0.69.tar.gz",
+        "https://mirror2.openwrt.org/sources/quilt-0.69.tar.gz"
+      ]
+    },
+    {
+      "file": "sed-4.10.tar.gz",
+      "sha256": "4d179ffaf92ec4dcec541f7c032be1c3b9a1856f4970adb95a505221702f5277",
+      "urls": [
+        "mirror://gnu/sed/sed-4.10.tar.gz",
+        "https://sources.cdn.openwrt.org/sed-4.10.tar.gz",
+        "https://sources.openwrt.org/sed-4.10.tar.gz",
+        "https://mirror2.openwrt.org/sources/sed-4.10.tar.gz"
+      ]
+    },
+    {
+      "file": "squashfs4-4.7.5.tar.zst",
+      "sha256": "504dbc8e6709ac904c4e6929ebba6f88c125b2b9775371f0cd5d9967bfba89e1",
+      "urls": [
+        "https://sources.cdn.openwrt.org/squashfs4-4.7.5.tar.zst",
+        "https://sources.openwrt.org/squashfs4-4.7.5.tar.zst",
+        "https://mirror2.openwrt.org/sources/squashfs4-4.7.5.tar.zst"
+      ]
+    },
+    {
+      "file": "tar-1.35.tar.gz",
+      "sha256": "14d55e32063ea9526e057fbf35fcabd53378e769787eff7919c3755b02d2b57e",
+      "urls": [
+        "mirror://gnu/tar/tar-1.35.tar.gz",
+        "https://sources.cdn.openwrt.org/tar-1.35.tar.gz",
+        "https://sources.openwrt.org/tar-1.35.tar.gz",
+        "https://mirror2.openwrt.org/sources/tar-1.35.tar.gz"
+      ]
+    },
+    {
+      "file": "u-boot-2026.10.tar.bz2",
+      "sha256": "3f856da3cbbc93af51ff95fde18588a348b4a26723b01d9841e999d988481015",
+      "urls": [
+        "https://u-boot.osuosl.org/u-boot-2026.10.tar.bz2",
+        "https://git.u-boot-project.org/u-boot/u-boot/-/releases/v2026.10/downloads/u-boot-2026.10.tar.bz2",
+        "https://sources.cdn.openwrt.org/u-boot-2026.10.tar.bz2",
+        "https://sources.openwrt.org/u-boot-2026.10.tar.bz2",
+        "https://mirror2.openwrt.org/sources/u-boot-2026.10.tar.bz2"
+      ]
+    },
+    {
+      "file": "util-linux-2.42.4.tar.xz",
+      "sha256": "fbd62a100ab7bb8746ba0661255c3c48185b1e9021507c624da01fbc696330ec",
+      "urls": [
+        "mirror://kernel/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz",
+        "https://sources.cdn.openwrt.org/util-linux-2.42.4.tar.xz",
+        "https://sources.openwrt.org/util-linux-2.42.4.tar.xz",
+        "https://mirror2.openwrt.org/sources/util-linux-2.42.4.tar.xz"
+      ]
+    },
+    {
+      "file": "xxHash-0.8.3.tar.zst",
+      "sha256": "69f3e49799db17894a5e4c5e10d3de59f12a8c454e7b6a1ba9d0cf16d9a34515",
+      "urls": [
+        "https://sources.cdn.openwrt.org/xxHash-0.8.3.tar.zst",
+        "https://sources.openwrt.org/xxHash-0.8.3.tar.zst",
+        "https://mirror2.openwrt.org/sources/xxHash-0.8.3.tar.zst"
+      ]
+    },
+    {
+      "file": "xz-5.8.5.tar.bz2",
+      "sha256": "68510a9bfaf7ab6b76d2020dcbe1500d8d242b2f5fcb1402e18d31e3b8b58273",
+      "urls": [
+        "mirror://sourceforge/lzmautils/xz-5.8.5.tar.bz2",
+        "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.bz2",
+        "https://tukaani.org/xz/xz-5.8.5.tar.bz2",
+        "https://sources.cdn.openwrt.org/xz-5.8.5.tar.bz2",
+        "https://sources.openwrt.org/xz-5.8.5.tar.bz2",
+        "https://mirror2.openwrt.org/sources/xz-5.8.5.tar.bz2"
+      ]
+    },
+    {
+      "file": "zip30.tar.gz",
+      "sha256": "f0e8bb1f9b7eb0b01285495a2699df3a4b766784c1765a8f1aeedf63c0806369",
+      "urls": [
+        "mirror://sourceforge/infozip/zip30.tar.gz",
+        "https://sources.cdn.openwrt.org/zip30.tar.gz",
+        "https://sources.openwrt.org/zip30.tar.gz",
+        "https://mirror2.openwrt.org/sources/zip30.tar.gz"
+      ]
+    },
+    {
+      "file": "zlib-1.3.2.tar.xz",
+      "sha256": "d7a0654783a4da529d1bb793b7ad9c3318020af77667bcae35f95d0e42a792f3",
+      "urls": [
+        "https://github.com/madler/zlib/releases/download/v1.3.2/zlib-1.3.2.tar.xz",
+        "https://sources.cdn.openwrt.org/zlib-1.3.2.tar.xz",
+        "https://sources.openwrt.org/zlib-1.3.2.tar.xz",
+        "https://mirror2.openwrt.org/sources/zlib-1.3.2.tar.xz"
+      ]
+    },
+    {
+      "file": "zstd-1.6.0.tar.gz",
+      "sha256": "2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8",
+      "urls": [
+        "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz",
+        "https://sources.cdn.openwrt.org/zstd-1.6.0.tar.gz",
+        "https://sources.openwrt.org/zstd-1.6.0.tar.gz",
+        "https://mirror2.openwrt.org/sources/zstd-1.6.0.tar.gz"
+      ]
+    }
+  ],
+  "baseDownloads": [
+    {
+      "file": "apk-3.0.10_git20261208.tar.zst",
+      "sha256": "2c87d8a5216ed6b1c3f896b51c1c95a6d8893e0455d4dcc53e0b8e2b67a9855d",
+      "urls": [
+        "https://sources.cdn.openwrt.org/apk-3.0.10_git20261208.tar.zst",
+        "https://sources.openwrt.org/apk-3.0.10_git20261208.tar.zst",
+        "https://mirror2.openwrt.org/sources/apk-3.0.10_git20261208.tar.zst"
+      ]
+    },
+    {
+      "file": "backports-7.2.tar.zst",
+      "sha256": "6ec76a4cb0988b5382b2fc5053610a56ada90b8ef6a5a4f2807cd433badb9454",
+      "urls": [
+        "https://github.com/openwrt/backports/releases/download/backports-v7.2/backports-7.2.tar.zst",
+        "https://sources.cdn.openwrt.org/backports-7.2.tar.zst",
+        "https://sources.openwrt.org/backports-7.2.tar.zst",
+        "https://mirror2.openwrt.org/sources/backports-7.2.tar.zst"
+      ]
+    },
+    {
+      "file": "broadcom-wl-4.150.10.5.tar.bz2",
+      "sha256": "a9f4e276a4d8d3a1cd0f2eb87080ae89b77f0a7140f06d4e9e2135fc44fdd533",
+      "urls": [
+        "https://sources.cdn.openwrt.org/broadcom-wl-4.150.10.5.tar.bz2",
+        "https://sources.openwrt.org/broadcom-wl-4.150.10.5.tar.bz2",
+        "https://mirror2.openwrt.org/sources/broadcom-wl-4.150.10.5.tar.bz2"
+      ]
+    },
+    {
+      "file": "busybox-1.38.0.tar.bz2",
+      "sha256": "34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2",
+      "urls": [
+        "https://www.busybox.net/downloads/busybox-1.38.0.tar.bz2",
+        "https://sources.buildroot.net/busybox/busybox-1.38.0.tar.bz2",
+        "https://sources.cdn.openwrt.org/busybox-1.38.0.tar.bz2",
+        "https://sources.openwrt.org/busybox-1.38.0.tar.bz2",
+        "https://mirror2.openwrt.org/sources/busybox-1.38.0.tar.bz2"
+      ]
+    },
+    {
+      "file": "ca-certificates_20261130.tar.xz",
+      "sha256": "d469c8dd18e7a86ea8eb2a6ec15b7febdcc7aaf97793dcb63b4ceecb3e9a6e20",
+      "urls": [
+        "mirror://debian/pool/main/c/ca-certificates/ca-certificates_20261130.tar.xz",
+        "https://sources.cdn.openwrt.org/ca-certificates_20261130.tar.xz",
+        "https://sources.openwrt.org/ca-certificates_20261130.tar.xz",
+        "https://mirror2.openwrt.org/sources/ca-certificates_20261130.tar.xz"
+      ]
+    },
+    {
+      "file": "dnsmasq-2.93.tar.xz",
+      "sha256": "0c00d4e5c97c8306e5fb932b348b34269c9c29a0e7df0e8e82958b407092bc19",
+      "urls": [
+        "https://thekelleys.org.uk/dnsmasq/dnsmasq-2.93.tar.xz",
+        "https://sources.cdn.openwrt.org/dnsmasq-2.93.tar.xz",
+        "https://sources.openwrt.org/dnsmasq-2.93.tar.xz",
+        "https://mirror2.openwrt.org/sources/dnsmasq-2.93.tar.xz"
+      ]
+    },
+    {
+      "file": "dropbear-2026.95.tar.bz2",
+      "sha256": "931b8ed5e8f5493951af656bf0e52164e7cc49a073f8942fabb580472680ad36",
+      "urls": [
+        "https://matt.ucc.asn.au/dropbear/releases/dropbear-2026.95.tar.bz2",
+        "https://dropbear.nl/mirror/releases/dropbear-2026.95.tar.bz2",
+        "https://sources.cdn.openwrt.org/dropbear-2026.95.tar.bz2",
+        "https://sources.openwrt.org/dropbear-2026.95.tar.bz2",
+        "https://mirror2.openwrt.org/sources/dropbear-2026.95.tar.bz2"
+      ]
+    },
+    {
+      "file": "firewall4-2026.12.23~59a9db83.tar.zst",
+      "sha256": "c5936688be5d203ec96037c0b0eb35389835b9b5e6decf2ccd7c9fc69d8f282d",
+      "urls": [
+        "https://sources.cdn.openwrt.org/firewall4-2026.12.23~59a9db83.tar.zst",
+        "https://sources.openwrt.org/firewall4-2026.12.23~59a9db83.tar.zst",
+        "https://mirror2.openwrt.org/sources/firewall4-2026.12.23~59a9db83.tar.zst"
+      ]
+    },
+    {
+      "file": "fstools-2026.11.28~b5f65a44.tar.zst",
+      "sha256": "56c57b11f71c58995a1f0295d81e90d3d073d38ca21d51af2cdd10de681ac02b",
+      "urls": [
+        "https://sources.cdn.openwrt.org/fstools-2026.11.28~b5f65a44.tar.zst",
+        "https://sources.openwrt.org/fstools-2026.11.28~b5f65a44.tar.zst",
+        "https://mirror2.openwrt.org/sources/fstools-2026.11.28~b5f65a44.tar.zst"
+      ]
+    },
+    {
+      "file": "fwtool-2025.10.03~04cd252e.tar.zst",
+      "sha256": "d0c72a6326aa5a5ee8360b0727075643aec63febc4849ab8f13aed315115d7ab",
+      "urls": [
+        "https://sources.cdn.openwrt.org/fwtool-2025.10.03~04cd252e.tar.zst",
+        "https://sources.openwrt.org/fwtool-2025.10.03~04cd252e.tar.zst",
+        "https://mirror2.openwrt.org/sources/fwtool-2025.10.03~04cd252e.tar.zst"
+      ]
+    },
+    {
+      "file": "hostapd-2026.12.03~96e58eab.tar.zst",
+      "sha256": "887ce6f40aa1a23ccbd1ff06c80c09d8ec549f96355158319e6f4ab028020fc7",
+      "urls": [
+        "https://sources.cdn.openwrt.org/hostapd-2026.12.03~96e58eab.tar.zst",
+        "https://sources.openwrt.org/hostapd-2026.12.03~96e58eab.tar.zst",
+        "https://mirror2.openwrt.org/sources/hostapd-2026.12.03~96e58eab.tar.zst"
+      ]
+    },
+    {
+      "file": "iw-6.17.tar.xz",
+      "sha256": "7d182e498289ab39b257da6780d562e415377107f50358ee5b55b8cfe40b1e33",
+      "urls": [
+        "mirror://kernel/software/network/iw/iw-6.17.tar.xz",
+        "https://sources.cdn.openwrt.org/iw-6.17.tar.xz",
+        "https://sources.openwrt.org/iw-6.17.tar.xz",
+        "https://mirror2.openwrt.org/sources/iw-6.17.tar.xz"
+      ]
+    },
+    {
+      "file": "jansson-2.15.1.tar.gz",
+      "sha256": "0c7114dc0b2d22a670724a1f95922029d7077c19dbf79a584cb8084d2f267f2f",
+      "urls": [
+        "https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz",
+        "https://sources.cdn.openwrt.org/jansson-2.15.1.tar.gz",
+        "https://sources.openwrt.org/jansson-2.15.1.tar.gz",
+        "https://mirror2.openwrt.org/sources/jansson-2.15.1.tar.gz"
+      ]
+    },
+    {
+      "file": "json-c-0.19-nodoc.tar.gz",
+      "sha256": "704927172443309a8efeb162060bb215548e1286e5568514007dd2cc35a0a164",
+      "urls": [
+        "https://github.com/json-c/json-c/releases/download/json-c-0.19-20260627/json-c-0.19-nodoc.tar.gz",
+        "https://sources.cdn.openwrt.org/json-c-0.19-nodoc.tar.gz",
+        "https://sources.openwrt.org/json-c-0.19-nodoc.tar.gz",
+        "https://mirror2.openwrt.org/sources/json-c-0.19-nodoc.tar.gz"
+      ]
+    },
+    {
+      "file": "jsonfilter-2026.03.16~b9034210.tar.zst",
+      "sha256": "e8616b3eee53c6dd3420a7d800337e13a61e1333dfbd8551b50ab15bafd94a0e",
+      "urls": [
+        "https://sources.cdn.openwrt.org/jsonfilter-2026.03.16~b9034210.tar.zst",
+        "https://sources.openwrt.org/jsonfilter-2026.03.16~b9034210.tar.zst",
+        "https://mirror2.openwrt.org/sources/jsonfilter-2026.03.16~b9034210.tar.zst"
+      ]
+    },
+    {
+      "file": "libffi-3.8.3.tar.gz",
+      "sha256": "ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2",
+      "urls": [
+        "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz",
+        "https://sources.cdn.openwrt.org/libffi-3.8.3.tar.gz",
+        "https://sources.openwrt.org/libffi-3.8.3.tar.gz",
+        "https://mirror2.openwrt.org/sources/libffi-3.8.3.tar.gz"
+      ]
+    },
+    {
+      "file": "libmd-1.3.0.tar.xz",
+      "sha256": "fc0f1eb6b6766470326f2c014693809190e67dba84274a6fbae9d4912d066706",
+      "urls": [
+        "https://archive.hadrons.org/software/libmd/libmd-1.3.0.tar.xz",
+        "https://sources.cdn.openwrt.org/libmd-1.3.0.tar.xz",
+        "https://sources.openwrt.org/libmd-1.3.0.tar.xz",
+        "https://mirror2.openwrt.org/sources/libmd-1.3.0.tar.xz"
+      ]
+    },
+    {
+      "file": "libmnl-1.0.5.tar.bz2",
+      "sha256": "274b9b919ef3152bfb3da3a13c950dd60d6e2bcd54230ffeca298d03b40d0525",
+      "urls": [
+        "https://www.netfilter.org/projects/libmnl/files/libmnl-1.0.5.tar.bz2",
+        "https://ftp.netfilter.org/pub/libmnl/libmnl-1.0.5.tar.bz2",
+        "https://sources.cdn.openwrt.org/libmnl-1.0.5.tar.bz2",
+        "https://sources.openwrt.org/libmnl-1.0.5.tar.bz2",
+        "https://mirror2.openwrt.org/sources/libmnl-1.0.5.tar.bz2"
+      ]
+    },
+    {
+      "file": "libnftnl-1.3.2.tar.xz",
+      "sha256": "c97abc3409f8fa396b4462b2bb7f147a3a47a4ddc97cfa0b2f18890c9cfde8b0",
+      "urls": [
+        "https://netfilter.org/projects/libnftnl/files/libnftnl-1.3.2.tar.xz",
+        "https://sources.cdn.openwrt.org/libnftnl-1.3.2.tar.xz",
+        "https://sources.openwrt.org/libnftnl-1.3.2.tar.xz",
+        "https://mirror2.openwrt.org/sources/libnftnl-1.3.2.tar.xz"
+      ]
+    },
+    {
+      "file": "libnl-tiny-2025.12.02~40493a65.tar.zst",
+      "sha256": "b45c72c26961fa6eafc14f73693c2fe463912c4cb0488ccea232d61b425c60d5",
+      "urls": [
+        "https://sources.cdn.openwrt.org/libnl-tiny-2025.12.02~40493a65.tar.zst",
+        "https://sources.openwrt.org/libnl-tiny-2025.12.02~40493a65.tar.zst",
+        "https://mirror2.openwrt.org/sources/libnl-tiny-2025.12.02~40493a65.tar.zst"
+      ]
+    },
+    {
+      "file": "libpcap-1.11.1.tar.xz",
+      "sha256": "ac3b1ee6c6b3a52f77d530b4b54d08f8adcb9929c2c47ac5bfd3db70e73df6da",
+      "urls": [
+        "https://www.tcpdump.org/release/libpcap-1.11.1.tar.xz",
+        "https://sources.cdn.openwrt.org/libpcap-1.11.1.tar.xz",
+        "https://sources.openwrt.org/libpcap-1.11.1.tar.xz",
+        "https://mirror2.openwrt.org/sources/libpcap-1.11.1.tar.xz"
+      ]
+    },
+    {
+      "file": "libselinux-3.12.1.tar.gz",
+      "sha256": "a486a071e7bac9034a0c406d7b50940b2f7f51ebea95a875fbed8a18ac1c1adc",
+      "urls": [
+        "https://github.com/SELinuxProject/selinux/releases/download/v3.12.1/libselinux-3.12.1.tar.gz",
+        "https://sources.cdn.openwrt.org/libselinux-3.12.1.tar.gz",
+        "https://sources.openwrt.org/libselinux-3.12.1.tar.gz",
+        "https://mirror2.openwrt.org/sources/libselinux-3.12.1.tar.gz"
+      ]
+    },
+    {
+      "file": "libsepol-3.12.1.tar.gz",
+      "sha256": "cbbbf484ae5f1f8c7ece2b044bf0122e9502684eb4a061f52a8ca2b49e402e63",
+      "urls": [
+        "https://github.com/SELinuxProject/selinux/releases/download/v3.12.1/libsepol-3.12.1.tar.gz",
+        "https://sources.cdn.openwrt.org/libsepol-3.12.1.tar.gz",
+        "https://sources.openwrt.org/libsepol-3.12.1.tar.gz",
+        "https://mirror2.openwrt.org/sources/libsepol-3.12.1.tar.gz"
+      ]
+    },
+    {
+      "file": "libubox-2026.11.27~18441876.tar.zst",
+      "sha256": "b15dc54edfd8451eae3cc64f17b58c0a534d02fcf0fdc40b885a92b86cc36702",
+      "urls": [
+        "https://sources.cdn.openwrt.org/libubox-2026.11.27~18441876.tar.zst",
+        "https://sources.openwrt.org/libubox-2026.11.27~18441876.tar.zst",
+        "https://mirror2.openwrt.org/sources/libubox-2026.11.27~18441876.tar.zst"
+      ]
+    },
+    {
+      "file": "linux-firmware-20261124.tar.xz",
+      "sha256": "2cabe10253005f55bf4bbc0ebb25c0964d66f7c4121ffa47853ff1e70ea1aa54",
+      "urls": [
+        "mirror://kernel/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
+        "https://sources.cdn.openwrt.org/linux-firmware-20261124.tar.xz",
+        "https://sources.openwrt.org/linux-firmware-20261124.tar.xz",
+        "https://mirror2.openwrt.org/sources/linux-firmware-20261124.tar.xz"
+      ]
+    },
+    {
+      "file": "lua-5.1.5.tar.gz",
+      "sha256": "2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333",
+      "urls": [
+        "https://www.lua.org/ftp/lua-5.1.5.tar.gz",
+        "https://www.tecgraf.puc-rio.br/lua/ftp/lua-5.1.5.tar.gz",
+        "https://sources.cdn.openwrt.org/lua-5.1.5.tar.gz",
+        "https://sources.openwrt.org/lua-5.1.5.tar.gz",
+        "https://mirror2.openwrt.org/sources/lua-5.1.5.tar.gz"
+      ]
+    },
+    {
+      "file": "mbedtls-3.6.8.tar.bz2",
+      "sha256": "bc54b818e87f49c0b3281dd85d24adaede0e63b4e822e3fbd49c005a38b9595b",
+      "urls": [
+        "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-3.6.8/mbedtls-3.6.8.tar.bz2",
+        "https://sources.cdn.openwrt.org/mbedtls-3.6.8.tar.bz2",
+        "https://sources.openwrt.org/mbedtls-3.6.8.tar.bz2",
+        "https://mirror2.openwrt.org/sources/mbedtls-3.6.8.tar.bz2"
+      ]
+    },
+    {
+      "file": "mt76-2026.12.17~8ff5a5a1.tar.zst",
+      "sha256": "0d3830403a1e03c10671eedf0cce4ad17f71132f69377de5bc839f2c2fea5e21",
+      "urls": [
+        "https://sources.cdn.openwrt.org/mt76-2026.12.17~8ff5a5a1.tar.zst",
+        "https://sources.openwrt.org/mt76-2026.12.17~8ff5a5a1.tar.zst",
+        "https://mirror2.openwrt.org/sources/mt76-2026.12.17~8ff5a5a1.tar.zst"
+      ]
+    },
+    {
+      "file": "musl-fts-1.2.7.tar.xz",
+      "sha256": "29c62a600128e9189b1b2e1aea568546178eedf739527f657873b3b773072ecb",
+      "urls": [
+        "https://sources.cdn.openwrt.org/musl-fts-1.2.7.tar.xz",
+        "https://sources.openwrt.org/musl-fts-1.2.7.tar.xz",
+        "https://mirror2.openwrt.org/sources/musl-fts-1.2.7.tar.xz"
+      ]
+    },
+    {
+      "file": "ncurses-6.6.20260801.tar.zst",
+      "sha256": "a64061953353818a511e2ec7a284e10e89ac5ec62f3cdccc1ab549eb5f2d9c84",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ncurses-6.6.20260801.tar.zst",
+        "https://sources.openwrt.org/ncurses-6.6.20260801.tar.zst",
+        "https://mirror2.openwrt.org/sources/ncurses-6.6.20260801.tar.zst"
+      ]
+    },
+    {
+      "file": "netifd-2026.12.23~58202c3d.tar.zst",
+      "sha256": "6d2ab78ac2d335498af157c08020f2c1e156cd0f7331f7e66c4efd8381a8f4f8",
+      "urls": [
+        "https://sources.cdn.openwrt.org/netifd-2026.12.23~58202c3d.tar.zst",
+        "https://sources.openwrt.org/netifd-2026.12.23~58202c3d.tar.zst",
+        "https://mirror2.openwrt.org/sources/netifd-2026.12.23~58202c3d.tar.zst"
+      ]
+    },
+    {
+      "file": "nftables-1.1.7.tar.xz",
+      "sha256": "a6fbf060d8d4fff001517a2b94f356bb4366bfbf0ba366366f9d27cc38caa58f",
+      "urls": [
+        "https://netfilter.org/projects/nftables/files/nftables-1.1.7.tar.xz",
+        "https://sources.cdn.openwrt.org/nftables-1.1.7.tar.xz",
+        "https://sources.openwrt.org/nftables-1.1.7.tar.xz",
+        "https://mirror2.openwrt.org/sources/nftables-1.1.7.tar.xz"
+      ]
+    },
+    {
+      "file": "odhcp6c-2026.12.11~3f071959.tar.zst",
+      "sha256": "791b7b90f99653f487cc8974c1b5b7642f955ef7df9eeb12e600ec0746104657",
+      "urls": [
+        "https://sources.cdn.openwrt.org/odhcp6c-2026.12.11~3f071959.tar.zst",
+        "https://sources.openwrt.org/odhcp6c-2026.12.11~3f071959.tar.zst",
+        "https://mirror2.openwrt.org/sources/odhcp6c-2026.12.11~3f071959.tar.zst"
+      ]
+    },
+    {
+      "file": "odhcpd-2026.12.06~2ff11d6b.tar.zst",
+      "sha256": "b40de0c6d0f53f5ed22a3b6c9db404b78e5b5f5f7e962e6178c747d8ab203b97",
+      "urls": [
+        "https://sources.cdn.openwrt.org/odhcpd-2026.12.06~2ff11d6b.tar.zst",
+        "https://sources.openwrt.org/odhcpd-2026.12.06~2ff11d6b.tar.zst",
+        "https://mirror2.openwrt.org/sources/odhcpd-2026.12.06~2ff11d6b.tar.zst"
+      ]
+    },
+    {
+      "file": "openssl-3.5.10.tar.gz",
+      "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
+      "urls": [
+        "https://www.openssl.org/source/openssl-3.5.10.tar.gz",
+        "https://www.openssl.org/source/old/3.5/openssl-3.5.10.tar.gz",
+        "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz",
+        "https://sources.cdn.openwrt.org/openssl-3.5.10.tar.gz",
+        "https://sources.openwrt.org/openssl-3.5.10.tar.gz",
+        "https://mirror2.openwrt.org/sources/openssl-3.5.10.tar.gz"
+      ]
+    },
+    {
+      "file": "openwrt-keyring-2025.12.10~f0670054.tar.zst",
+      "sha256": "a8e0c09678109c576a54ed5101ac83131015533da899c10d9e276c200cf97b1b",
+      "urls": [
+        "https://sources.cdn.openwrt.org/openwrt-keyring-2025.12.10~f0670054.tar.zst",
+        "https://sources.openwrt.org/openwrt-keyring-2025.12.10~f0670054.tar.zst",
+        "https://mirror2.openwrt.org/sources/openwrt-keyring-2025.12.10~f0670054.tar.zst"
+      ]
+    },
+    {
+      "file": "pcre2-10.50.tar.bz2",
+      "sha256": "7fab184d17d8f24f52deb4eb3782af7484541913cbc75295c5d292b1cf9e1a1d",
+      "urls": [
+        "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2",
+        "https://sources.cdn.openwrt.org/pcre2-10.50.tar.bz2",
+        "https://sources.openwrt.org/pcre2-10.50.tar.bz2",
+        "https://mirror2.openwrt.org/sources/pcre2-10.50.tar.bz2"
+      ]
+    },
+    {
+      "file": "ppp-2.5.5.tar.gz",
+      "sha256": "0ebbcfef906d16cfbb9cbdd19c0d92aa3df2fd8fdd29731f614c58d16a279aa5",
+      "urls": [
+        "https://download.samba.org/pub/ppp/ppp-2.5.5.tar.gz",
+        "https://sources.cdn.openwrt.org/ppp-2.5.5.tar.gz",
+        "https://sources.openwrt.org/ppp-2.5.5.tar.gz",
+        "https://mirror2.openwrt.org/sources/ppp-2.5.5.tar.gz"
+      ]
+    },
+    {
+      "file": "procd-2026.12.14~e9c33ebe.tar.zst",
+      "sha256": "eb1b534665a549cb9b7c5075bb70040733daaa3079d8e17076e76b20d90425ba",
+      "urls": [
+        "https://sources.cdn.openwrt.org/procd-2026.12.14~e9c33ebe.tar.zst",
+        "https://sources.openwrt.org/procd-2026.12.14~e9c33ebe.tar.zst",
+        "https://mirror2.openwrt.org/sources/procd-2026.12.14~e9c33ebe.tar.zst"
+      ]
+    },
+    {
+      "file": "trusted-firmware-a-v2.12.tar.gz",
+      "sha256": "b4c047493cac1152203e1ba121ae57267e4899b7bf56eb365e22a933342d31c9",
+      "urls": [
+        "https://codeload.github.com/TrustedFirmware-A/trusted-firmware-a/tar.gz/v2.12?/trusted-firmware-a-v2.12.tar.gz",
+        "https://sources.cdn.openwrt.org/trusted-firmware-a-v2.12.tar.gz",
+        "https://sources.openwrt.org/trusted-firmware-a-v2.12.tar.gz",
+        "https://mirror2.openwrt.org/sources/trusted-firmware-a-v2.12.tar.gz"
+      ]
+    },
+    {
+      "file": "u-boot-2026.07.tar.bz2",
+      "sha256": "78e8bfc382fe388f9b55aa1daf8c563522a037779b5d4c349d1415e381f1243e",
+      "urls": [
+        "https://u-boot.osuosl.org/u-boot-2026.07.tar.bz2",
+        "https://git.u-boot-project.org/u-boot/u-boot/-/releases/v2026.07/downloads/u-boot-2026.07.tar.bz2",
+        "https://sources.cdn.openwrt.org/u-boot-2026.07.tar.bz2",
+        "https://sources.openwrt.org/u-boot-2026.07.tar.bz2",
+        "https://mirror2.openwrt.org/sources/u-boot-2026.07.tar.bz2"
+      ]
+    },
+    {
+      "file": "ubox-2026.12.12~e3465c53.tar.zst",
+      "sha256": "b8294df695c332f90ea805e6d1205bde7011fec072f306814644992276f48473",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ubox-2026.12.12~e3465c53.tar.zst",
+        "https://sources.openwrt.org/ubox-2026.12.12~e3465c53.tar.zst",
+        "https://mirror2.openwrt.org/sources/ubox-2026.12.12~e3465c53.tar.zst"
+      ]
+    },
+    {
+      "file": "ubus-2026.11.23~faa929a7.tar.zst",
+      "sha256": "262fda4523758804dafd23f8d584ebd7a92d0182b2195dc9c26ce7912efb66ca",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ubus-2026.11.23~faa929a7.tar.zst",
+        "https://sources.openwrt.org/ubus-2026.11.23~faa929a7.tar.zst",
+        "https://mirror2.openwrt.org/sources/ubus-2026.11.23~faa929a7.tar.zst"
+      ]
+    },
+    {
+      "file": "ucert-2025.10.03~57270b24.tar.zst",
+      "sha256": "a926fefa957f42c40caa9f8592f4c63a0a56af9094a9995eb0dfc5d82c9591cf",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ucert-2025.10.03~57270b24.tar.zst",
+        "https://sources.openwrt.org/ucert-2025.10.03~57270b24.tar.zst",
+        "https://mirror2.openwrt.org/sources/ucert-2025.10.03~57270b24.tar.zst"
+      ]
+    },
+    {
+      "file": "uci-2026.03.12~74f6277a.tar.zst",
+      "sha256": "2a89fa06a8254a68f871550970cc9811fa5b97e2ba5e6209f6643f1637af43f6",
+      "urls": [
+        "https://sources.cdn.openwrt.org/uci-2026.03.12~74f6277a.tar.zst",
+        "https://sources.openwrt.org/uci-2026.03.12~74f6277a.tar.zst",
+        "https://mirror2.openwrt.org/sources/uci-2026.03.12~74f6277a.tar.zst"
+      ]
+    },
+    {
+      "file": "uclient-2026.12.14~33d346a8.tar.zst",
+      "sha256": "52465ea70db920c1010eae0e4f528e10356e22867cecce464d263ad41ee5be30",
+      "urls": [
+        "https://sources.cdn.openwrt.org/uclient-2026.12.14~33d346a8.tar.zst",
+        "https://sources.openwrt.org/uclient-2026.12.14~33d346a8.tar.zst",
+        "https://mirror2.openwrt.org/sources/uclient-2026.12.14~33d346a8.tar.zst"
+      ]
+    },
+    {
+      "file": "ucode-2026.12.13~fda347dd.tar.zst",
+      "sha256": "2364d0ef01f119365e003e84b8cf4ee92aef4cd97a4951fc2fdba7f9074b2712",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ucode-2026.12.13~fda347dd.tar.zst",
+        "https://sources.openwrt.org/ucode-2026.12.13~fda347dd.tar.zst",
+        "https://mirror2.openwrt.org/sources/ucode-2026.12.13~fda347dd.tar.zst"
+      ]
+    },
+    {
+      "file": "udebug-2026.09.25~6726e98a.tar.zst",
+      "sha256": "b1696025aedcc68927d97b5e9503dbe6bd2fafa34495f7a5d90d63b7fa1970dc",
+      "urls": [
+        "https://sources.cdn.openwrt.org/udebug-2026.09.25~6726e98a.tar.zst",
+        "https://sources.openwrt.org/udebug-2026.09.25~6726e98a.tar.zst",
+        "https://mirror2.openwrt.org/sources/udebug-2026.09.25~6726e98a.tar.zst"
+      ]
+    },
+    {
+      "file": "urngd-2025.10.03~f17e33d9.tar.zst",
+      "sha256": "7ca9e2e796b28df27b9b1ecd35987fe6e0ae2425e4ec92dff420386572dbbdc9",
+      "urls": [
+        "https://sources.cdn.openwrt.org/urngd-2025.10.03~f17e33d9.tar.zst",
+        "https://sources.openwrt.org/urngd-2025.10.03~f17e33d9.tar.zst",
+        "https://mirror2.openwrt.org/sources/urngd-2025.10.03~f17e33d9.tar.zst"
+      ]
+    },
+    {
+      "file": "usign-2025.10.03~c4c72b1b.tar.zst",
+      "sha256": "889e58b295505bdde749ec260414fd24411ce2437e5049a7d5cf4e410e8cbe9d",
+      "urls": [
+        "https://sources.cdn.openwrt.org/usign-2025.10.03~c4c72b1b.tar.zst",
+        "https://sources.openwrt.org/usign-2025.10.03~c4c72b1b.tar.zst",
+        "https://mirror2.openwrt.org/sources/usign-2025.10.03~c4c72b1b.tar.zst"
+      ]
+    },
+    {
+      "file": "ustp-2026.10.28~1be05eb1.tar.zst",
+      "sha256": "5a377b9330f2429df5afffbf2f454e383bd2d4277385dd2f46c85fd77fc2077d",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ustp-2026.10.28~1be05eb1.tar.zst",
+        "https://sources.openwrt.org/ustp-2026.10.28~1be05eb1.tar.zst",
+        "https://mirror2.openwrt.org/sources/ustp-2026.10.28~1be05eb1.tar.zst"
+      ]
+    },
+    {
+      "file": "ustream-ssl-2026.12.16~56be6cb4.tar.zst",
+      "sha256": "7d9f3fa300f5f9148bd6ef99e05b4ef8da1a7c14d574e80540083d0f8ea2ea4a",
+      "urls": [
+        "https://sources.cdn.openwrt.org/ustream-ssl-2026.12.16~56be6cb4.tar.zst",
+        "https://sources.openwrt.org/ustream-ssl-2026.12.16~56be6cb4.tar.zst",
+        "https://mirror2.openwrt.org/sources/ustream-ssl-2026.12.16~56be6cb4.tar.zst"
+      ]
+    },
+    {
+      "file": "wireless-regdb-2026.09.03.tar.xz",
+      "sha256": "b22e0901227b820cd1c280abe681a15b773a5103a5e10dc442e94ebb34cbf58d",
+      "urls": [
+        "mirror://kernel/software/network/wireless-regdb/wireless-regdb-2026.09.03.tar.xz",
+        "https://sources.cdn.openwrt.org/wireless-regdb-2026.09.03.tar.xz",
+        "https://sources.openwrt.org/wireless-regdb-2026.09.03.tar.xz",
+        "https://mirror2.openwrt.org/sources/wireless-regdb-2026.09.03.tar.xz"
+      ]
+    },
+    {
+      "file": "zlib-2.3.3.tar.zst",
+      "sha256": "c3ebdd6698f644dc4f21f7ce55180ae98bf72636f541c0edc8757126b63ce868",
+      "urls": [
+        "https://sources.cdn.openwrt.org/zlib-2.3.3.tar.zst",
+        "https://sources.openwrt.org/zlib-2.3.3.tar.zst",
+        "https://mirror2.openwrt.org/sources/zlib-2.3.3.tar.zst"
+      ]
+    }
+  ],
+  "baseBuiltDirs": [
+    "base-files",
+    "boot/arm-trusted-firmware-tools/host",
+    "boot/uboot-mediatek",
+    "boot/uboot-tools",
+    "firmware/linux-firmware",
+    "firmware/wireless-regdb",
+    "kernel/bpf-headers",
+    "kernel/gpio-button-hotplug",
+    "kernel/linux",
+    "kernel/mac80211",
+    "kernel/mt76",
+    "libs/jansson",
+    "libs/libffi",
+    "libs/libjson-c",
+    "libs/libjson-c/host",
+    "libs/libmd",
+    "libs/libmnl",
+    "libs/libnftnl",
+    "libs/libnl-tiny",
+    "libs/libpcap",
+    "libs/libselinux",
+    "libs/libsepol",
+    "libs/libubox",
+    "libs/libubox/host",
+    "libs/mbedtls",
+    "libs/musl-fts",
+    "libs/ncurses",
+    "libs/ncurses/host",
+    "libs/openssl",
+    "libs/pcre2",
+    "libs/toolchain",
+    "libs/uclient",
+    "libs/udebug",
+    "libs/ustream-ssl",
+    "libs/zlib",
+    "network/config/firewall4",
+    "network/config/netifd",
+    "network/config/wifi-scripts",
+    "network/ipv6/odhcp6c",
+    "network/services/dnsmasq",
+    "network/services/dropbear",
+    "network/services/hostapd",
+    "network/services/odhcpd",
+    "network/services/ppp",
+    "network/services/ustp",
+    "network/utils/iw",
+    "network/utils/nftables",
+    "network/utils/resolveip",
+    "system/apk",
+    "system/ca-certificates",
+    "system/fstools",
+    "system/fwtool",
+    "system/fwtool/host",
+    "system/hardware-support",
+    "system/mtd",
+    "system/openwrt-keyring",
+    "system/procd",
+    "system/ubox",
+    "system/ubus",
+    "system/ucert/host",
+    "system/uci",
+    "system/urandom-seed",
+    "system/urngd",
+    "system/usign",
+    "system/usign/host",
+    "utils/busybox",
+    "utils/fitblk",
+    "utils/jsonfilter",
+    "utils/lua",
+    "utils/mtd-utils",
+    "utils/ucode",
+    "utils/util-linux"
+  ],
+  "packages": {
+    "devel/gperf/host": {
+      "dir": "devel/gperf",
+      "makeTarget": "package/feeds/base/gperf/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "gperf-3.3.tar.gz",
+          "sha256": "fd87e0aba7e43ae054837afd6cd4db03a3f2693deb3619085e6ed9d8d9604ad8",
+          "urls": [
+            "mirror://gnu/gperf/gperf-3.3.tar.gz",
+            "https://sources.cdn.openwrt.org/gperf-3.3.tar.gz",
+            "https://sources.openwrt.org/gperf-3.3.tar.gz",
+            "https://mirror2.openwrt.org/sources/gperf-3.3.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/csstidy/host": {
+      "dir": "feeds/luci/csstidy",
+      "makeTarget": "package/feeds/luci/csstidy/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "csstidy-2021.06.13~707feaec.tar.zst",
+          "sha256": "c90cdb3ff2ecae469d86abf04f5631356b8a913e03f4537c491ea31cde5f0225",
+          "urls": [
+            "https://sources.cdn.openwrt.org/csstidy-2021.06.13~707feaec.tar.zst",
+            "https://sources.openwrt.org/csstidy-2021.06.13~707feaec.tar.zst",
+            "https://mirror2.openwrt.org/sources/csstidy-2021.06.13~707feaec.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci": {
+      "dir": "feeds/luci/luci",
+      "makeTarget": "package/feeds/luci/luci/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-app-package-manager",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/luci-light",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-adblock-fast": {
+      "dir": "feeds/luci/luci-app-adblock-fast",
+      "makeTarget": "package/feeds/luci/luci-app-adblock-fast/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/adblock-fast",
+        "system/rpcd",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-adblock-fast"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-firewall": {
+      "dir": "feeds/luci/luci-app-firewall",
+      "makeTarget": "package/feeds/luci/luci-app-firewall/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-firewall"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-https-dns-proxy": {
+      "dir": "feeds/luci/luci-app-https-dns-proxy",
+      "makeTarget": "package/feeds/luci/luci-app-https-dns-proxy/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/https-dns-proxy",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-https-dns-proxy"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-nlbwmon": {
+      "dir": "feeds/luci/luci-app-nlbwmon",
+      "makeTarget": "package/feeds/luci/luci-app-nlbwmon/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/luci-lib-chartjs",
+        "feeds/packages/nlbwmon",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-nlbwmon"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-package-manager": {
+      "dir": "feeds/luci/luci-app-package-manager",
+      "makeTarget": "package/feeds/luci/luci-app-package-manager/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-package-manager"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-pbr": {
+      "dir": "feeds/luci/luci-app-pbr",
+      "makeTarget": "package/feeds/luci/luci-app-pbr/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/pbr",
+        "system/rpcd",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-pbr"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-sqm": {
+      "dir": "feeds/luci/luci-app-sqm",
+      "makeTarget": "package/feeds/luci/luci-app-sqm/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/sqm-scripts",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-sqm"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-tailscale-community": {
+      "dir": "feeds/luci/luci-app-tailscale-community",
+      "makeTarget": "package/feeds/luci/luci-app-tailscale-community/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/tailscale",
+        "network/utils/iproute2",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-tailscale-community"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-upnp": {
+      "dir": "feeds/luci/luci-app-upnp",
+      "makeTarget": "package/feeds/luci/luci-app-upnp/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/miniupnpd/miniupnpd",
+        "system/rpcd",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-upnp"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-usteer": {
+      "dir": "feeds/luci/luci-app-usteer",
+      "makeTarget": "package/feeds/luci/luci-app-usteer/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/usteer",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-usteer"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-watchcat": {
+      "dir": "feeds/luci/luci-app-watchcat",
+      "makeTarget": "package/feeds/luci/luci-app-watchcat/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/watchcat",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-watchcat"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-app-wol": {
+      "dir": "feeds/luci/luci-app-wol",
+      "makeTarget": "package/feeds/luci/luci-app-wol/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/packages/etherwake",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-app-wol"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-base": {
+      "dir": "feeds/luci/luci-base",
+      "makeTarget": "package/feeds/luci/luci-base/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/lucihttp",
+        "feeds/luci/rpcd-mod-luci",
+        "feeds/luci/ucode-mod-html",
+        "feeds/packages/cgi-io",
+        "system/rpcd",
+        "utils/lua/host",
+        "utils/ucode",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-base"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-base/host": {
+      "dir": "feeds/luci/luci-base",
+      "makeTarget": "package/feeds/luci/luci-base/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-lib-chartjs": {
+      "dir": "feeds/luci/luci-lib-chartjs",
+      "makeTarget": "package/feeds/luci/luci-lib-chartjs/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-lib-chartjs"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-lib-uqr": {
+      "dir": "feeds/luci/luci-lib-uqr",
+      "makeTarget": "package/feeds/luci/luci-lib-uqr/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-lib-uqr"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-light": {
+      "dir": "feeds/luci/luci-light",
+      "makeTarget": "package/feeds/luci/luci-light/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-app-firewall",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/luci-mod-admin-full",
+        "feeds/luci/luci-proto-ipv6",
+        "feeds/luci/luci-proto-ppp",
+        "feeds/luci/luci-theme-bootstrap",
+        "feeds/luci/rpcd-mod-rrdns",
+        "network/services/uhttpd",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-light"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-mod-admin-full": {
+      "dir": "feeds/luci/luci-mod-admin-full",
+      "makeTarget": "package/feeds/luci/luci-mod-admin-full/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/luci-mod-network",
+        "feeds/luci/luci-mod-status",
+        "feeds/luci/luci-mod-system",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-mod-admin-full"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-mod-network": {
+      "dir": "feeds/luci/luci-mod-network",
+      "makeTarget": "package/feeds/luci/luci-mod-network/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/luci-lib-uqr",
+        "system/rpcd",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-mod-network"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-mod-status": {
+      "dir": "feeds/luci/luci-mod-status",
+      "makeTarget": "package/feeds/luci/luci-mod-status/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "network/utils/iwinfo",
+        "system/rpcd",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-mod-status"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-mod-system": {
+      "dir": "feeds/luci/luci-mod-system",
+      "makeTarget": "package/feeds/luci/luci-mod-system/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-mod-system"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-proto-ipv6": {
+      "dir": "feeds/luci/luci-proto-ipv6",
+      "makeTarget": "package/feeds/luci/luci-proto-ipv6/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-proto-ipv6"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-proto-ppp": {
+      "dir": "feeds/luci/luci-proto-ppp",
+      "makeTarget": "package/feeds/luci/luci-proto-ppp/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-proto-ppp"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-proto-wireguard": {
+      "dir": "feeds/luci/luci-proto-wireguard",
+      "makeTarget": "package/feeds/luci/luci-proto-wireguard/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/luci-lib-uqr",
+        "network/utils/resolveip",
+        "network/utils/wireguard-tools",
+        "utils/lua/host",
+        "utils/ucode",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-proto-wireguard"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-ssl": {
+      "dir": "feeds/luci/luci-ssl",
+      "makeTarget": "package/feeds/luci/luci-ssl/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-app-package-manager",
+        "feeds/luci/luci-base/host",
+        "feeds/luci/luci-light",
+        "utils/lua/host",
+        "utils/px5g-mbedtls",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-ssl"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/luci-theme-bootstrap": {
+      "dir": "feeds/luci/luci-theme-bootstrap",
+      "makeTarget": "package/feeds/luci/luci-theme-bootstrap/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/luci/csstidy/host",
+        "feeds/luci/luci-base",
+        "feeds/luci/luci-base/host",
+        "utils/lua/host",
+        "utils/ucode/host"
+      ],
+      "configPackages": [
+        "luci-theme-bootstrap"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/lucihttp": {
+      "dir": "feeds/luci/lucihttp",
+      "makeTarget": "package/feeds/luci/lucihttp/compile",
+      "isHost": false,
+      "deps": [
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "liblucihttp",
+        "liblucihttp-ucode"
+      ],
+      "downloads": [
+        {
+          "file": "lucihttp-2023.03.15~9b5b683f.tar.zst",
+          "sha256": "dc054c1ed2b90ae6a97080f999e8571770e9ed86aa0100bbc1bdab820c78f10b",
+          "urls": [
+            "https://sources.cdn.openwrt.org/lucihttp-2023.03.15~9b5b683f.tar.zst",
+            "https://sources.openwrt.org/lucihttp-2023.03.15~9b5b683f.tar.zst",
+            "https://mirror2.openwrt.org/sources/lucihttp-2023.03.15~9b5b683f.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/rpcd-mod-luci": {
+      "dir": "feeds/luci/rpcd-mod-luci",
+      "makeTarget": "package/feeds/luci/rpcd-mod-luci/compile",
+      "isHost": false,
+      "deps": [
+        "network/utils/iwinfo",
+        "system/rpcd"
+      ],
+      "configPackages": [
+        "rpcd-mod-luci"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/rpcd-mod-rrdns": {
+      "dir": "feeds/luci/rpcd-mod-rrdns",
+      "makeTarget": "package/feeds/luci/rpcd-mod-rrdns/compile",
+      "isHost": false,
+      "deps": [
+        "system/rpcd"
+      ],
+      "configPackages": [
+        "rpcd-mod-rrdns"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/luci/ucode-mod-html": {
+      "dir": "feeds/luci/ucode-mod-html",
+      "makeTarget": "package/feeds/luci/ucode-mod-html/compile",
+      "isHost": false,
+      "deps": [
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "ucode-mod-html"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/miniupnpd/miniupnpd": {
+      "dir": "feeds/miniupnpd/miniupnpd",
+      "makeTarget": "package/feeds/miniupnpd/miniupnpd/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/libcap-ng",
+        "libs/libnetfilter-conntrack",
+        "network/utils/iptables",
+        "utils/util-linux"
+      ],
+      "configPackages": [
+        "miniupnpd-nftables"
+      ],
+      "downloads": [
+        {
+          "file": "miniupnpd-2.3.14.tar.gz",
+          "sha256": "8f17c6a4ac9044dd50c7e37b402d8bcebeba00e6097bfa7912de0148b2f2d7de",
+          "urls": [
+            "https://github.com/miniupnp/miniupnp/releases/download/miniupnpd_2_3_14/miniupnpd-2.3.14.tar.gz",
+            "https://sources.cdn.openwrt.org/miniupnpd-2.3.14.tar.gz",
+            "https://sources.openwrt.org/miniupnpd-2.3.14.tar.gz",
+            "https://mirror2.openwrt.org/sources/miniupnpd-2.3.14.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/adblock-fast": {
+      "dir": "feeds/packages/adblock-fast",
+      "makeTarget": "package/feeds/packages/adblock-fast/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/curl",
+        "network/utils/resolveip",
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "adblock-fast"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/attr": {
+      "dir": "feeds/packages/attr",
+      "makeTarget": "package/feeds/packages/attr/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "attr-2.6.0.tar.xz",
+          "sha256": "6c8a2148a7b85043b68492bce43316b0e2e214fc4e628c7ede078e76e216330b",
+          "urls": [
+            "mirror://savannah/attr/attr-2.6.0.tar.xz",
+            "https://sources.cdn.openwrt.org/attr-2.6.0.tar.xz",
+            "https://sources.openwrt.org/attr-2.6.0.tar.xz",
+            "https://mirror2.openwrt.org/sources/attr-2.6.0.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/bluez": {
+      "dir": "feeds/packages/bluez",
+      "makeTarget": "package/feeds/packages/bluez/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/dbus",
+        "feeds/packages/glib2",
+        "feeds/packages/libical",
+        "libs/ncurses",
+        "libs/readline"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "bluez-5.88.tar.xz",
+          "sha256": "6952c39eb5f8b0ee712cc50ab3bcff03be17c410dd97ca640f4849d9a1653ba3",
+          "urls": [
+            "mirror://kernel/linux/bluetooth/bluez-5.88.tar.xz",
+            "https://sources.cdn.openwrt.org/bluez-5.88.tar.xz",
+            "https://sources.openwrt.org/bluez-5.88.tar.xz",
+            "https://mirror2.openwrt.org/sources/bluez-5.88.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/c-ares": {
+      "dir": "feeds/packages/c-ares",
+      "makeTarget": "package/feeds/packages/c-ares/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libcares"
+      ],
+      "downloads": [
+        {
+          "file": "c-ares-1.34.9.tar.gz",
+          "sha256": "9364b70a12eb59a06830fb488d9357f90100dff0d98b23ea3593a183d43e6f2f",
+          "urls": [
+            "https://github.com/c-ares/c-ares/releases/download/v1.34.9/c-ares-1.34.9.tar.gz",
+            "https://sources.cdn.openwrt.org/c-ares-1.34.9.tar.gz",
+            "https://sources.openwrt.org/c-ares-1.34.9.tar.gz",
+            "https://mirror2.openwrt.org/sources/c-ares-1.34.9.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/cgi-io": {
+      "dir": "feeds/packages/cgi-io",
+      "makeTarget": "package/feeds/packages/cgi-io/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "cgi-io"
+      ],
+      "downloads": [
+        {
+          "file": "cgi-io-2026.07.21~31cb3c89.tar.zst",
+          "sha256": "ecb2ce93b5f62d9fa35ca2b514faa5ef14e462d782bc1dd0de0e4b2ecabcec71",
+          "urls": [
+            "https://sources.cdn.openwrt.org/cgi-io-2026.07.21~31cb3c89.tar.zst",
+            "https://sources.openwrt.org/cgi-io-2026.07.21~31cb3c89.tar.zst",
+            "https://mirror2.openwrt.org/sources/cgi-io-2026.07.21~31cb3c89.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/curl": {
+      "dir": "feeds/packages/curl",
+      "makeTarget": "package/feeds/packages/curl/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/gnutls",
+        "feeds/packages/libidn2",
+        "feeds/packages/nghttp2"
+      ],
+      "configPackages": [
+        "curl",
+        "libcurl"
+      ],
+      "downloads": [
+        {
+          "file": "curl-8.24.0.tar.xz",
+          "sha256": "fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174",
+          "urls": [
+            "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.xz",
+            "https://curl.se/download/curl-8.24.0.tar.xz",
+            "https://sources.cdn.openwrt.org/curl-8.24.0.tar.xz",
+            "https://sources.openwrt.org/curl-8.24.0.tar.xz",
+            "https://mirror2.openwrt.org/sources/curl-8.24.0.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/dbus": {
+      "dir": "feeds/packages/dbus",
+      "makeTarget": "package/feeds/packages/dbus/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/expat"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "dbus-1.16.6.tar.xz",
+          "sha256": "b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a",
+          "urls": [
+            "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.6.tar.xz",
+            "https://sources.cdn.openwrt.org/dbus-1.16.6.tar.xz",
+            "https://sources.openwrt.org/dbus-1.16.6.tar.xz",
+            "https://mirror2.openwrt.org/sources/dbus-1.16.6.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/etherwake": {
+      "dir": "feeds/packages/etherwake",
+      "makeTarget": "package/feeds/packages/etherwake/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "etherwake"
+      ],
+      "downloads": [
+        {
+          "file": "etherwake_1.09.orig.tar.gz",
+          "sha256": "54241c7689579dc86e29e6afbc6d60e69f97135091a1395c8a10f6d5a2daec1d",
+          "urls": [
+            "https://ftp.debian.org/debian/pool/main/e/etherwake/etherwake_1.09.orig.tar.gz",
+            "https://sources.cdn.openwrt.org/etherwake_1.09.orig.tar.gz",
+            "https://sources.openwrt.org/etherwake_1.09.orig.tar.gz",
+            "https://mirror2.openwrt.org/sources/etherwake_1.09.orig.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/expat": {
+      "dir": "feeds/packages/expat",
+      "makeTarget": "package/feeds/packages/expat/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "expat-2.11.0.tar.gz",
+          "sha256": "b3e3fcbb629e4d357a9cc0af5b146b85959bcf1cefe87e529d2c0a9234be737f",
+          "urls": [
+            "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.gz",
+            "https://sources.cdn.openwrt.org/expat-2.11.0.tar.gz",
+            "https://sources.openwrt.org/expat-2.11.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/expat-2.11.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/gdbm": {
+      "dir": "feeds/packages/gdbm",
+      "makeTarget": "package/feeds/packages/gdbm/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "gdbm-1.25.tar.gz",
+          "sha256": "d02db3c5926ed877f8817b81cd1f92f53ef74ca8c6db543fbba0271b34f393ec",
+          "urls": [
+            "mirror://gnu/gdbm/gdbm-1.25.tar.gz",
+            "https://sources.cdn.openwrt.org/gdbm-1.25.tar.gz",
+            "https://sources.openwrt.org/gdbm-1.25.tar.gz",
+            "https://mirror2.openwrt.org/sources/gdbm-1.25.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/glib2": {
+      "dir": "feeds/packages/glib2",
+      "makeTarget": "package/feeds/packages/glib2/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/attr"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "glib-2.90.3.tar.xz",
+          "sha256": "03210c169b2e5f122fd7e12070c7423f4fbf9139cecdeb9c6a11ef4d46773574",
+          "urls": [
+            "mirror://gnome/sources/glib/2.90/glib-2.90.3.tar.xz",
+            "https://sources.cdn.openwrt.org/glib-2.90.3.tar.xz",
+            "https://sources.openwrt.org/glib-2.90.3.tar.xz",
+            "https://mirror2.openwrt.org/sources/glib-2.90.3.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/gnutls": {
+      "dir": "feeds/packages/gnutls",
+      "makeTarget": "package/feeds/packages/gnutls/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/libtasn1",
+        "libs/gettext-full/host",
+        "libs/gmp",
+        "libs/nettle"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "gnutls-3.8.14.tar.xz",
+          "sha256": "7e2d258071f5db9620aa7ff34259331d004f7beafa3eb18560cfaf60acfbf02a",
+          "urls": [
+            "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz",
+            "https://sources.cdn.openwrt.org/gnutls-3.8.14.tar.xz",
+            "https://sources.openwrt.org/gnutls-3.8.14.tar.xz",
+            "https://mirror2.openwrt.org/sources/gnutls-3.8.14.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/golang-bootstrap/host": {
+      "dir": "feeds/packages/golang-bootstrap",
+      "makeTarget": "package/feeds/packages/golang-bootstrap/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/golang/host": {
+      "dir": "feeds/packages/golang",
+      "makeTarget": "package/feeds/packages/golang/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/golang1.27/host"
+      ],
+      "configPackages": [],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/golang1.27/host": {
+      "dir": "feeds/packages/golang1.27",
+      "makeTarget": "package/feeds/packages/golang1.27/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/golang-bootstrap/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "go1.27.5.src.tar.gz",
+          "sha256": "72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779",
+          "urls": [
+            "https://go.dev/dl/go1.27.5.src.tar.gz",
+            "https://golang.google.cn/dl/go1.27.5.src.tar.gz",
+            "https://mirrors.nju.edu.cn/golang/go1.27.5.src.tar.gz",
+            "https://mirrors.ustc.edu.cn/golang/go1.27.5.src.tar.gz",
+            "https://sources.cdn.openwrt.org/go1.27.5.src.tar.gz",
+            "https://sources.openwrt.org/go1.27.5.src.tar.gz",
+            "https://mirror2.openwrt.org/sources/go1.27.5.src.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": true,
+      "needsBpf": false
+    },
+    "feeds/packages/htop": {
+      "dir": "feeds/packages/htop",
+      "makeTarget": "package/feeds/packages/htop/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/lm-sensors",
+        "libs/ncurses"
+      ],
+      "configPackages": [
+        "htop"
+      ],
+      "downloads": [
+        {
+          "file": "htop-3.5.3.tar.gz",
+          "sha256": "edf25ee020a5263ffbef9eef5a8c14392bf74e78b3d5c8bc64d9343dd9a82605",
+          "urls": [
+            "https://codeload.github.com/htop-dev/htop/tar.gz/3.5.3?/htop-3.5.3.tar.gz",
+            "https://sources.cdn.openwrt.org/htop-3.5.3.tar.gz",
+            "https://sources.openwrt.org/htop-3.5.3.tar.gz",
+            "https://mirror2.openwrt.org/sources/htop-3.5.3.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/https-dns-proxy": {
+      "dir": "feeds/packages/https-dns-proxy",
+      "makeTarget": "package/feeds/packages/https-dns-proxy/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/c-ares",
+        "feeds/packages/curl",
+        "feeds/packages/libev",
+        "network/utils/resolveip"
+      ],
+      "configPackages": [
+        "https-dns-proxy"
+      ],
+      "downloads": [
+        {
+          "file": "https-dns-proxy-2026.05.06.tar.zst",
+          "sha256": "345f14e0a05e032754cea440f5e8798c6896cf5bc7cc12b3c7ed1c8d34e4daad",
+          "urls": [
+            "https://sources.cdn.openwrt.org/https-dns-proxy-2026.05.06.tar.zst",
+            "https://sources.openwrt.org/https-dns-proxy-2026.05.06.tar.zst",
+            "https://mirror2.openwrt.org/sources/https-dns-proxy-2026.05.06.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/i2c-tools": {
+      "dir": "feeds/packages/i2c-tools",
+      "makeTarget": "package/feeds/packages/i2c-tools/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/python-setuptools/host",
+        "feeds/packages/python3"
+      ],
+      "configPackages": [
+        "i2c-tools",
+        "libi2c"
+      ],
+      "downloads": [
+        {
+          "file": "i2c-tools-4.4.tar.xz",
+          "sha256": "8b15f0a880ab87280c40cfd7235cfff28134bf14d5646c07518b1ff6642a2473",
+          "urls": [
+            "mirror://kernel/software/utils/i2c-tools/i2c-tools-4.4.tar.xz",
+            "https://sources.cdn.openwrt.org/i2c-tools-4.4.tar.xz",
+            "https://sources.openwrt.org/i2c-tools-4.4.tar.xz",
+            "https://mirror2.openwrt.org/sources/i2c-tools-4.4.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/iperf3": {
+      "dir": "feeds/packages/iperf3",
+      "makeTarget": "package/feeds/packages/iperf3/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "iperf3",
+        "libiperf3"
+      ],
+      "downloads": [
+        {
+          "file": "iperf-3.22.2.tar.gz",
+          "sha256": "b9c1cc6c7e16152e0fff7921bd3a88d9d242c4670edf4df6ef815e89d9b260a4",
+          "urls": [
+            "https://downloads.es.net/pub/iperf/iperf-3.22.2.tar.gz",
+            "https://sources.cdn.openwrt.org/iperf-3.22.2.tar.gz",
+            "https://sources.openwrt.org/iperf-3.22.2.tar.gz",
+            "https://mirror2.openwrt.org/sources/iperf-3.22.2.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/irqbalance": {
+      "dir": "feeds/packages/irqbalance",
+      "makeTarget": "package/feeds/packages/irqbalance/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/glib2"
+      ],
+      "configPackages": [
+        "irqbalance"
+      ],
+      "downloads": [
+        {
+          "file": "irqbalance-1.9.5.tar.zst",
+          "sha256": "a9d53209c5e31503cdc61518ca5887bb01cf1dab546928272a9aa7051713e4be",
+          "urls": [
+            "https://sources.cdn.openwrt.org/irqbalance-1.9.5.tar.zst",
+            "https://sources.openwrt.org/irqbalance-1.9.5.tar.zst",
+            "https://mirror2.openwrt.org/sources/irqbalance-1.9.5.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/libcap-ng": {
+      "dir": "feeds/packages/libcap-ng",
+      "makeTarget": "package/feeds/packages/libcap-ng/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libcap-ng"
+      ],
+      "downloads": [
+        {
+          "file": "libcap-ng-0.8.4.tar.gz",
+          "sha256": "68581d3b38e7553cb6f6ddf7813b1fc99e52856f21421f7b477ce5abd2605a8a",
+          "urls": [
+            "https://people.redhat.com/sgrubb/libcap-ng/libcap-ng-0.8.4.tar.gz",
+            "https://sources.cdn.openwrt.org/libcap-ng-0.8.4.tar.gz",
+            "https://sources.openwrt.org/libcap-ng-0.8.4.tar.gz",
+            "https://mirror2.openwrt.org/sources/libcap-ng-0.8.4.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/libev": {
+      "dir": "feeds/packages/libev",
+      "makeTarget": "package/feeds/packages/libev/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libev"
+      ],
+      "downloads": [
+        {
+          "file": "libev-4.33.tar.gz",
+          "sha256": "507eb7b8d1015fbec5b935f34ebed15bf346bed04a11ab82b8eee848c4205aea",
+          "urls": [
+            "https://dist.schmorp.de/libev/Attic/libev-4.33.tar.gz",
+            "https://sources.cdn.openwrt.org/libev-4.33.tar.gz",
+            "https://sources.openwrt.org/libev-4.33.tar.gz",
+            "https://mirror2.openwrt.org/sources/libev-4.33.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/libical": {
+      "dir": "feeds/packages/libical",
+      "makeTarget": "package/feeds/packages/libical/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libical-3.0.20.tar.gz",
+          "sha256": "e73de92f5a6ce84c1b00306446b290a2b08cdf0a80988eca0a2c9d5c3510b4c2",
+          "urls": [
+            "https://github.com/libical/libical/releases/download/v3.0.20/libical-3.0.20.tar.gz",
+            "https://sources.cdn.openwrt.org/libical-3.0.20.tar.gz",
+            "https://sources.openwrt.org/libical-3.0.20.tar.gz",
+            "https://mirror2.openwrt.org/sources/libical-3.0.20.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/libidn2": {
+      "dir": "feeds/packages/libidn2",
+      "makeTarget": "package/feeds/packages/libidn2/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libunistring"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libidn2-2.3.8.tar.gz",
+          "sha256": "f557911bf6171621e1f72ff35f5b1825bb35b52ed45325dcdee931e5d3c0787a",
+          "urls": [
+            "mirror://gnu/libidn/libidn2-2.3.8.tar.gz",
+            "https://sources.cdn.openwrt.org/libidn2-2.3.8.tar.gz",
+            "https://sources.openwrt.org/libidn2-2.3.8.tar.gz",
+            "https://mirror2.openwrt.org/sources/libidn2-2.3.8.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/libtasn1": {
+      "dir": "feeds/packages/libtasn1",
+      "makeTarget": "package/feeds/packages/libtasn1/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libtasn1-4.21.0.tar.gz",
+          "sha256": "1d8a444a223cc5464240777346e125de51d8e6abf0b8bac742ac84609167dc87",
+          "urls": [
+            "mirror://gnu/libtasn1/libtasn1-4.21.0.tar.gz",
+            "https://sources.cdn.openwrt.org/libtasn1-4.21.0.tar.gz",
+            "https://sources.openwrt.org/libtasn1-4.21.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/libtasn1-4.21.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/lm-sensors": {
+      "dir": "feeds/packages/lm-sensors",
+      "makeTarget": "package/feeds/packages/lm-sensors/compile",
+      "isHost": false,
+      "deps": [
+        "libs/sysfsutils"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "lm-sensors-3.6.2.tar.gz",
+          "sha256": "c6a0587e565778a40d88891928bf8943f27d353f382d5b745a997d635978a8f0",
+          "urls": [
+            "https://codeload.github.com/hramrach/lm-sensors/tar.gz/V3-6-2?/lm-sensors-3.6.2.tar.gz",
+            "https://sources.cdn.openwrt.org/lm-sensors-3.6.2.tar.gz",
+            "https://sources.openwrt.org/lm-sensors-3.6.2.tar.gz",
+            "https://mirror2.openwrt.org/sources/lm-sensors-3.6.2.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/nghttp2": {
+      "dir": "feeds/packages/nghttp2",
+      "makeTarget": "package/feeds/packages/nghttp2/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libnghttp2"
+      ],
+      "downloads": [
+        {
+          "file": "nghttp2-1.70.0.tar.xz",
+          "sha256": "e05cb1388eaca3830aded4ccf20044b6e1ac1a61411dcca11b0437c4285c8bc2",
+          "urls": [
+            "https://github.com/nghttp2/nghttp2/releases/download/v1.70.0/nghttp2-1.70.0.tar.xz",
+            "https://sources.cdn.openwrt.org/nghttp2-1.70.0.tar.xz",
+            "https://sources.openwrt.org/nghttp2-1.70.0.tar.xz",
+            "https://mirror2.openwrt.org/sources/nghttp2-1.70.0.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/nlbwmon": {
+      "dir": "feeds/packages/nlbwmon",
+      "makeTarget": "package/feeds/packages/nlbwmon/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "nlbwmon"
+      ],
+      "downloads": [
+        {
+          "file": "nlbwmon-2025.06.02~29236be6.tar.zst",
+          "sha256": "f8dd6bbf4d0122d2925183b9b19b8d1d3f21f0c129a2546814bbd7e8cc5ef0b9",
+          "urls": [
+            "https://sources.cdn.openwrt.org/nlbwmon-2025.06.02~29236be6.tar.zst",
+            "https://sources.openwrt.org/nlbwmon-2025.06.02~29236be6.tar.zst",
+            "https://mirror2.openwrt.org/sources/nlbwmon-2025.06.02~29236be6.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/pbr": {
+      "dir": "feeds/packages/pbr",
+      "makeTarget": "package/feeds/packages/pbr/compile",
+      "isHost": false,
+      "deps": [
+        "network/utils/iproute2",
+        "network/utils/resolveip",
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "pbr"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/prometheus-node-exporter-ucode": {
+      "dir": "feeds/packages/prometheus-node-exporter-ucode",
+      "makeTarget": "package/feeds/packages/prometheus-node-exporter-ucode/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/rpcd-mod-wireguard",
+        "network/services/uhttpd",
+        "system/rpcd",
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "prometheus-node-exporter-ucode",
+        "prometheus-node-exporter-ucode-dnsmasq",
+        "prometheus-node-exporter-ucode-hwmon",
+        "prometheus-node-exporter-ucode-nat_traffic",
+        "prometheus-node-exporter-ucode-netstat",
+        "prometheus-node-exporter-ucode-openwrt",
+        "prometheus-node-exporter-ucode-thermal",
+        "prometheus-node-exporter-ucode-uci_dhcp_host",
+        "prometheus-node-exporter-ucode-watchdog",
+        "prometheus-node-exporter-ucode-wifi",
+        "prometheus-node-exporter-ucode-wireguard"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python-build/host": {
+      "dir": "feeds/packages/python-build",
+      "makeTarget": "package/feeds/packages/python-build/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/python-flit-core/host",
+        "feeds/packages/python-installer/host",
+        "feeds/packages/python-packaging/host",
+        "feeds/packages/python-pyproject-hooks/host",
+        "feeds/packages/python3/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "build-1.6.1.tar.gz",
+          "sha256": "51cc11666391ab6f092070437ac747002ff46f3e4113a3622177ee6b488bfc53",
+          "urls": [
+            "https://files.pythonhosted.org/packages/source/b/build/build-1.6.1.tar.gz",
+            "https://sources.cdn.openwrt.org/build-1.6.1.tar.gz",
+            "https://sources.openwrt.org/build-1.6.1.tar.gz",
+            "https://mirror2.openwrt.org/sources/build-1.6.1.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python-flit-core/host": {
+      "dir": "feeds/packages/python-flit-core",
+      "makeTarget": "package/feeds/packages/python-flit-core/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/python3/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "flit_core-3.12.0.tar.gz",
+          "sha256": "18f63100d6f94385c6ed57a72073443e1a71a4acb4339491615d0f16d6ff01b2",
+          "urls": [
+            "https://files.pythonhosted.org/packages/source/f/flit-core/flit_core-3.12.0.tar.gz",
+            "https://sources.cdn.openwrt.org/flit_core-3.12.0.tar.gz",
+            "https://sources.openwrt.org/flit_core-3.12.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/flit_core-3.12.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python-installer/host": {
+      "dir": "feeds/packages/python-installer",
+      "makeTarget": "package/feeds/packages/python-installer/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/python-flit-core/host",
+        "feeds/packages/python3/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "installer-1.1.0.tar.gz",
+          "sha256": "5adc0c01ce62d809989e246987cd68944fe5df8af562d0358f65b2ab15cb5de7",
+          "urls": [
+            "https://files.pythonhosted.org/packages/source/i/installer/installer-1.1.0.tar.gz",
+            "https://sources.cdn.openwrt.org/installer-1.1.0.tar.gz",
+            "https://sources.openwrt.org/installer-1.1.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/installer-1.1.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python-packaging/host": {
+      "dir": "feeds/packages/python-packaging",
+      "makeTarget": "package/feeds/packages/python-packaging/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/python-flit-core/host",
+        "feeds/packages/python-installer/host",
+        "feeds/packages/python3/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "packaging-26.4.tar.gz",
+          "sha256": "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a",
+          "urls": [
+            "https://files.pythonhosted.org/packages/source/p/packaging/packaging-26.4.tar.gz",
+            "https://sources.cdn.openwrt.org/packaging-26.4.tar.gz",
+            "https://sources.openwrt.org/packaging-26.4.tar.gz",
+            "https://mirror2.openwrt.org/sources/packaging-26.4.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python-pyproject-hooks/host": {
+      "dir": "feeds/packages/python-pyproject-hooks",
+      "makeTarget": "package/feeds/packages/python-pyproject-hooks/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/python-flit-core/host",
+        "feeds/packages/python-installer/host",
+        "feeds/packages/python3/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "pyproject_hooks-1.3.3.tar.gz",
+          "sha256": "defda19b854fa0d3bd4f76ea4ddcba8abd7dcfcdd585a6690ade050744fc5f43",
+          "urls": [
+            "https://files.pythonhosted.org/packages/source/p/pyproject_hooks/pyproject_hooks-1.3.3.tar.gz",
+            "https://sources.cdn.openwrt.org/pyproject_hooks-1.3.3.tar.gz",
+            "https://sources.openwrt.org/pyproject_hooks-1.3.3.tar.gz",
+            "https://mirror2.openwrt.org/sources/pyproject_hooks-1.3.3.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python-setuptools/host": {
+      "dir": "feeds/packages/python-setuptools",
+      "makeTarget": "package/feeds/packages/python-setuptools/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/python-packaging/host",
+        "feeds/packages/python-wheel/host",
+        "feeds/packages/python3/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "setuptools-84.2.1.tar.gz",
+          "sha256": "3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
+          "urls": [
+            "https://files.pythonhosted.org/packages/source/s/setuptools/setuptools-84.2.1.tar.gz",
+            "https://sources.cdn.openwrt.org/setuptools-84.2.1.tar.gz",
+            "https://sources.openwrt.org/setuptools-84.2.1.tar.gz",
+            "https://mirror2.openwrt.org/sources/setuptools-84.2.1.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python-wheel/host": {
+      "dir": "feeds/packages/python-wheel",
+      "makeTarget": "package/feeds/packages/python-wheel/host/compile",
+      "isHost": true,
+      "deps": [
+        "feeds/packages/python-build/host",
+        "feeds/packages/python-flit-core/host",
+        "feeds/packages/python-installer/host",
+        "feeds/packages/python3/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "wheel-0.48.0.tar.gz",
+          "sha256": "94800765601e9171bf5d58d066e640662842bcedcbab982b2c90787a2c987322",
+          "urls": [
+            "https://files.pythonhosted.org/packages/source/w/wheel/wheel-0.48.0.tar.gz",
+            "https://sources.cdn.openwrt.org/wheel-0.48.0.tar.gz",
+            "https://sources.openwrt.org/wheel-0.48.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/wheel-0.48.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python3": {
+      "dir": "feeds/packages/python3",
+      "makeTarget": "package/feeds/packages/python3/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/bluez",
+        "feeds/packages/gdbm",
+        "feeds/packages/python-build/host",
+        "feeds/packages/python-installer/host",
+        "feeds/packages/python-wheel/host",
+        "feeds/packages/python3/host",
+        "feeds/packages/sqlite3",
+        "feeds/packages/xz",
+        "feeds/packages/zstd",
+        "libs/ncurses",
+        "libs/readline",
+        "utils/bzip2",
+        "utils/util-linux"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "Python-3.14.11.tar.xz",
+          "sha256": "700b6544c39dab58dcde2d9358e77a3408995aa1bf9fa6eb51105432fe4e6335",
+          "urls": [
+            "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tar.xz",
+            "https://sources.cdn.openwrt.org/Python-3.14.11.tar.xz",
+            "https://sources.openwrt.org/Python-3.14.11.tar.xz",
+            "https://mirror2.openwrt.org/sources/Python-3.14.11.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/python3/host": {
+      "dir": "feeds/packages/python3",
+      "makeTarget": "package/feeds/packages/python3/host/compile",
+      "isHost": true,
+      "deps": [
+        "libs/libffi/host",
+        "utils/bzip2/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "Python-3.14.11.tar.xz",
+          "sha256": "700b6544c39dab58dcde2d9358e77a3408995aa1bf9fa6eb51105432fe4e6335",
+          "urls": [
+            "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tar.xz",
+            "https://sources.cdn.openwrt.org/Python-3.14.11.tar.xz",
+            "https://sources.openwrt.org/Python-3.14.11.tar.xz",
+            "https://mirror2.openwrt.org/sources/Python-3.14.11.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/rpcd-mod-wireguard": {
+      "dir": "feeds/packages/rpcd-mod-wireguard",
+      "makeTarget": "package/feeds/packages/rpcd-mod-wireguard/compile",
+      "isHost": false,
+      "deps": [
+        "system/rpcd"
+      ],
+      "configPackages": [
+        "rpcd-mod-wireguard"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/sqlite3": {
+      "dir": "feeds/packages/sqlite3",
+      "makeTarget": "package/feeds/packages/sqlite3/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "sqlite-autoconf-3550000.tar.gz",
+          "sha256": "1d9c4569215c99f8e8e1c4a8aa405a89105de45bb1ce010a6bfba9dfa74049e8",
+          "urls": [
+            "https://www.sqlite.org/2026/sqlite-autoconf-3550000.tar.gz",
+            "https://sources.cdn.openwrt.org/sqlite-autoconf-3550000.tar.gz",
+            "https://sources.openwrt.org/sqlite-autoconf-3550000.tar.gz",
+            "https://mirror2.openwrt.org/sources/sqlite-autoconf-3550000.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/sqm-scripts": {
+      "dir": "feeds/packages/sqm-scripts",
+      "makeTarget": "package/feeds/packages/sqm-scripts/compile",
+      "isHost": false,
+      "deps": [
+        "network/utils/iproute2"
+      ],
+      "configPackages": [
+        "sqm-scripts"
+      ],
+      "downloads": [
+        {
+          "file": "sqm-scripts-1.8.0.tar.zst",
+          "sha256": "65322cd90305838d6aab49b433e37b4601b603184bfe2442bee6c996d2bf7ade",
+          "urls": [
+            "https://sources.cdn.openwrt.org/sqm-scripts-1.8.0.tar.zst",
+            "https://sources.openwrt.org/sqm-scripts-1.8.0.tar.zst",
+            "https://mirror2.openwrt.org/sources/sqm-scripts-1.8.0.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/tailscale": {
+      "dir": "feeds/packages/tailscale",
+      "makeTarget": "package/feeds/packages/tailscale/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/golang/host"
+      ],
+      "configPackages": [
+        "tailscale"
+      ],
+      "downloads": [
+        {
+          "file": "tailscale-1.106.5.tar.gz",
+          "sha256": "bd66c6e2f1ab47b34c648d701ec3c3e0c47ac18dbaf2d49182328c7bee08f450",
+          "urls": [
+            "https://codeload.github.com/tailscale/tailscale/tar.gz/v1.106.5?/tailscale-1.106.5.tar.gz",
+            "https://sources.cdn.openwrt.org/tailscale-1.106.5.tar.gz",
+            "https://sources.openwrt.org/tailscale-1.106.5.tar.gz",
+            "https://mirror2.openwrt.org/sources/tailscale-1.106.5.tar.gz"
+          ]
+        }
+      ],
+      "isGo": true,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/usteer": {
+      "dir": "feeds/packages/usteer",
+      "makeTarget": "package/feeds/packages/usteer/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libpcap"
+      ],
+      "configPackages": [
+        "usteer"
+      ],
+      "downloads": [
+        {
+          "file": "usteer-2026.12.16~e6549816.tar.zst",
+          "sha256": "5f8078883e9325920a97d45f8840649d8f1eacc5788c5531fac97da36b458e06",
+          "urls": [
+            "https://sources.cdn.openwrt.org/usteer-2026.12.16~e6549816.tar.zst",
+            "https://sources.openwrt.org/usteer-2026.12.16~e6549816.tar.zst",
+            "https://mirror2.openwrt.org/sources/usteer-2026.12.16~e6549816.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/watchcat": {
+      "dir": "feeds/packages/watchcat",
+      "makeTarget": "package/feeds/packages/watchcat/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "watchcat"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/xz": {
+      "dir": "feeds/packages/xz",
+      "makeTarget": "package/feeds/packages/xz/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "xz-5.8.5.tar.bz2",
+          "sha256": "68510a9bfaf7ab6b76d2020dcbe1500d8d242b2f5fcb1402e18d31e3b8b58273",
+          "urls": [
+            "mirror://sourceforge/lzmautils/xz-5.8.5.tar.bz2",
+            "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.bz2",
+            "https://sources.cdn.openwrt.org/xz-5.8.5.tar.bz2",
+            "https://sources.openwrt.org/xz-5.8.5.tar.bz2",
+            "https://mirror2.openwrt.org/sources/xz-5.8.5.tar.bz2"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/packages/zstd": {
+      "dir": "feeds/packages/zstd",
+      "makeTarget": "package/feeds/packages/zstd/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "zstd-1.6.0.tar.gz",
+          "sha256": "2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8",
+          "urls": [
+            "https://github.com/facebook/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz",
+            "https://sources.cdn.openwrt.org/zstd-1.6.0.tar.gz",
+            "https://sources.openwrt.org/zstd-1.6.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/zstd-1.6.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "feeds/regdb/wireless-regdb": {
+      "dir": "feeds/regdb/wireless-regdb",
+      "makeTarget": "package/feeds/regdb/wireless-regdb/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "wireless-regdb"
+      ],
+      "downloads": [
+        {
+          "file": "wireless-regdb-2026.09.03.tar.xz",
+          "sha256": "b22e0901227b820cd1c280abe681a15b773a5103a5e10dc442e94ebb34cbf58d",
+          "urls": [
+            "mirror://kernel/software/network/wireless-regdb/wireless-regdb-2026.09.03.tar.xz",
+            "https://sources.cdn.openwrt.org/wireless-regdb-2026.09.03.tar.xz",
+            "https://sources.openwrt.org/wireless-regdb-2026.09.03.tar.xz",
+            "https://mirror2.openwrt.org/sources/wireless-regdb-2026.09.03.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/argp-standalone": {
+      "dir": "libs/argp-standalone",
+      "makeTarget": "package/feeds/base/argp-standalone/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "argp-standalone-1.3.tar.gz",
+          "sha256": "dec79694da1319acd2238ce95df57f3680fea2482096e483323fddf3d818d8be",
+          "urls": [
+            "https://www.lysator.liu.se/~nisse/misc/argp-standalone-1.3.tar.gz",
+            "https://sources.cdn.openwrt.org/argp-standalone-1.3.tar.gz",
+            "https://sources.openwrt.org/argp-standalone-1.3.tar.gz",
+            "https://mirror2.openwrt.org/sources/argp-standalone-1.3.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/elfutils": {
+      "dir": "libs/elfutils",
+      "makeTarget": "package/feeds/base/elfutils/compile",
+      "isHost": false,
+      "deps": [
+        "libs/argp-standalone",
+        "utils/bzip2"
+      ],
+      "configPackages": [
+        "libelf"
+      ],
+      "downloads": [
+        {
+          "file": "elfutils-0.197.tar.bz2",
+          "sha256": "1fdf525f22dcf796d99a99ba3ea00a1f7b1ae5421bc62e8443a708920b99b904",
+          "urls": [
+            "https://sourceware.org/elfutils/ftp/0.197/elfutils-0.197.tar.bz2",
+            "https://mirrors.kernel.org/sourceware/elfutils/0.197/elfutils-0.197.tar.bz2",
+            "https://sources.cdn.openwrt.org/elfutils-0.197.tar.bz2",
+            "https://sources.openwrt.org/elfutils-0.197.tar.bz2",
+            "https://mirror2.openwrt.org/sources/elfutils-0.197.tar.bz2"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/gettext-full/host": {
+      "dir": "libs/gettext-full",
+      "makeTarget": "package/feeds/base/gettext-full/host/compile",
+      "isHost": true,
+      "deps": [
+        "devel/gperf/host",
+        "libs/gnulib-l10n/host",
+        "libs/libiconv-full/host",
+        "libs/libunistring/host",
+        "libs/libxml2/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "gettext-1.0.tar.xz",
+          "sha256": "71132a3fb71e68245b8f2ac4e9e97137d3e5c02f415636eb508ae607bc01add7",
+          "urls": [
+            "mirror://gnu/gettext/gettext-1.0.tar.xz",
+            "https://sources.cdn.openwrt.org/gettext-1.0.tar.xz",
+            "https://sources.openwrt.org/gettext-1.0.tar.xz",
+            "https://mirror2.openwrt.org/sources/gettext-1.0.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/gmp": {
+      "dir": "libs/gmp",
+      "makeTarget": "package/feeds/base/gmp/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libgmp"
+      ],
+      "downloads": [
+        {
+          "file": "gmp-6.3.0.tar.gz",
+          "sha256": "e56fd59d76810932a0555aa15a14b61c16bed66110d3c75cc2ac49ddaa9ab24c",
+          "urls": [
+            "mirror://gnu/gmp/gmp-6.3.0.tar.gz",
+            "https://sources.cdn.openwrt.org/gmp-6.3.0.tar.gz",
+            "https://sources.openwrt.org/gmp-6.3.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/gmp-6.3.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/gnulib-l10n/host": {
+      "dir": "libs/gnulib-l10n",
+      "makeTarget": "package/feeds/base/gnulib-l10n/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "gnulib-l10n-20241231.tar.gz",
+          "sha256": "155752ba6796aa294cde87c2bf0e771a5891eeeacb131345be0e080a3ec0ceea",
+          "urls": [
+            "mirror://gnu/gnulib/gnulib-l10n-20241231.tar.gz",
+            "https://sources.cdn.openwrt.org/gnulib-l10n-20241231.tar.gz",
+            "https://sources.openwrt.org/gnulib-l10n-20241231.tar.gz",
+            "https://mirror2.openwrt.org/sources/gnulib-l10n-20241231.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libbpf": {
+      "dir": "libs/libbpf",
+      "makeTarget": "package/feeds/base/libbpf/compile",
+      "isHost": false,
+      "deps": [
+        "libs/elfutils"
+      ],
+      "configPackages": [
+        "libbpf"
+      ],
+      "downloads": [
+        {
+          "file": "libbpf-1.8.0.tar.zst",
+          "sha256": "35da9d3914234b82f80dd4da55325631ac9f3243b726b3a1c3e9437e716a33f0",
+          "urls": [
+            "https://sources.cdn.openwrt.org/libbpf-1.8.0.tar.zst",
+            "https://sources.openwrt.org/libbpf-1.8.0.tar.zst",
+            "https://mirror2.openwrt.org/sources/libbpf-1.8.0.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libffi/host": {
+      "dir": "libs/libffi",
+      "makeTarget": "package/feeds/base/libffi/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libffi-3.8.3.tar.gz",
+          "sha256": "ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2",
+          "urls": [
+            "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz",
+            "https://sources.cdn.openwrt.org/libffi-3.8.3.tar.gz",
+            "https://sources.openwrt.org/libffi-3.8.3.tar.gz",
+            "https://mirror2.openwrt.org/sources/libffi-3.8.3.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libiconv-full/host": {
+      "dir": "libs/libiconv-full",
+      "makeTarget": "package/feeds/base/libiconv-full/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libiconv-1.18.tar.gz",
+          "sha256": "3b08f5f4f9b4eb82f151a7040bfd6fe6c6fb922efe4b1659c66ea933276965e8",
+          "urls": [
+            "mirror://gnu/libiconv/libiconv-1.18.tar.gz",
+            "https://sources.cdn.openwrt.org/libiconv-1.18.tar.gz",
+            "https://sources.openwrt.org/libiconv-1.18.tar.gz",
+            "https://mirror2.openwrt.org/sources/libiconv-1.18.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libnetfilter-conntrack": {
+      "dir": "libs/libnetfilter-conntrack",
+      "makeTarget": "package/feeds/base/libnetfilter-conntrack/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libnfnetlink"
+      ],
+      "configPackages": [
+        "libnetfilter-conntrack"
+      ],
+      "downloads": [
+        {
+          "file": "libnetfilter_conntrack-1.1.1.tar.xz",
+          "sha256": "769d3eaf57fa4fbdb05dd12873b6cb9a5be7844d8937e222b647381d44284820",
+          "urls": [
+            "https://www.netfilter.org/projects/libnetfilter_conntrack/files/libnetfilter_conntrack-1.1.1.tar.xz",
+            "https://sources.cdn.openwrt.org/libnetfilter_conntrack-1.1.1.tar.xz",
+            "https://sources.openwrt.org/libnetfilter_conntrack-1.1.1.tar.xz",
+            "https://mirror2.openwrt.org/sources/libnetfilter_conntrack-1.1.1.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libnfnetlink": {
+      "dir": "libs/libnfnetlink",
+      "makeTarget": "package/feeds/base/libnfnetlink/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libnfnetlink"
+      ],
+      "downloads": [
+        {
+          "file": "libnfnetlink-1.0.2.tar.bz2",
+          "sha256": "b064c7c3d426efb4786e60a8e6859b82ee2f2c5e49ffeea640cfe4fe33cbc376",
+          "urls": [
+            "https://www.netfilter.org/projects/libnfnetlink/files/libnfnetlink-1.0.2.tar.bz2",
+            "https://ftp.netfilter.org/pub/libnfnetlink/libnfnetlink-1.0.2.tar.bz2",
+            "https://sources.cdn.openwrt.org/libnfnetlink-1.0.2.tar.bz2",
+            "https://sources.openwrt.org/libnfnetlink-1.0.2.tar.bz2",
+            "https://mirror2.openwrt.org/sources/libnfnetlink-1.0.2.tar.bz2"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libpcap": {
+      "dir": "libs/libpcap",
+      "makeTarget": "package/feeds/base/libpcap/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libpcap"
+      ],
+      "downloads": [
+        {
+          "file": "libpcap-1.11.1.tar.xz",
+          "sha256": "ac3b1ee6c6b3a52f77d530b4b54d08f8adcb9929c2c47ac5bfd3db70e73df6da",
+          "urls": [
+            "https://www.tcpdump.org/release/libpcap-1.11.1.tar.xz",
+            "https://sources.cdn.openwrt.org/libpcap-1.11.1.tar.xz",
+            "https://sources.openwrt.org/libpcap-1.11.1.tar.xz",
+            "https://mirror2.openwrt.org/sources/libpcap-1.11.1.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libunistring": {
+      "dir": "libs/libunistring",
+      "makeTarget": "package/feeds/base/libunistring/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libunistring-1.5.tar.xz",
+          "sha256": "fe89007a8a414ae4790b816b86859e877d3ab135db3c37f06541ff7e85ac344b",
+          "urls": [
+            "mirror://gnu/libunistring/libunistring-1.5.tar.xz",
+            "https://sources.cdn.openwrt.org/libunistring-1.5.tar.xz",
+            "https://sources.openwrt.org/libunistring-1.5.tar.xz",
+            "https://mirror2.openwrt.org/sources/libunistring-1.5.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libunistring/host": {
+      "dir": "libs/libunistring",
+      "makeTarget": "package/feeds/base/libunistring/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libunistring-1.5.tar.xz",
+          "sha256": "fe89007a8a414ae4790b816b86859e877d3ab135db3c37f06541ff7e85ac344b",
+          "urls": [
+            "mirror://gnu/libunistring/libunistring-1.5.tar.xz",
+            "https://sources.cdn.openwrt.org/libunistring-1.5.tar.xz",
+            "https://sources.openwrt.org/libunistring-1.5.tar.xz",
+            "https://mirror2.openwrt.org/sources/libunistring-1.5.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/libxml2/host": {
+      "dir": "libs/libxml2",
+      "makeTarget": "package/feeds/base/libxml2/host/compile",
+      "isHost": true,
+      "deps": [
+        "libs/libiconv-full/host"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libxml2-2.15.4.tar.xz",
+          "sha256": "98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821",
+          "urls": [
+            "mirror://gnome/sources/libxml2/2.15/libxml2-2.15.4.tar.xz",
+            "https://sources.cdn.openwrt.org/libxml2-2.15.4.tar.xz",
+            "https://sources.openwrt.org/libxml2-2.15.4.tar.xz",
+            "https://mirror2.openwrt.org/sources/libxml2-2.15.4.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/ncurses": {
+      "dir": "libs/ncurses",
+      "makeTarget": "package/feeds/base/ncurses/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libncurses",
+        "terminfo"
+      ],
+      "downloads": [
+        {
+          "file": "ncurses-6.6.20260801.tar.zst",
+          "sha256": "a64061953353818a511e2ec7a284e10e89ac5ec62f3cdccc1ab549eb5f2d9c84",
+          "urls": [
+            "https://sources.cdn.openwrt.org/ncurses-6.6.20260801.tar.zst",
+            "https://sources.openwrt.org/ncurses-6.6.20260801.tar.zst",
+            "https://mirror2.openwrt.org/sources/ncurses-6.6.20260801.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/nettle": {
+      "dir": "libs/nettle",
+      "makeTarget": "package/feeds/base/nettle/compile",
+      "isHost": false,
+      "deps": [
+        "libs/gmp"
+      ],
+      "configPackages": [
+        "libnettle"
+      ],
+      "downloads": [
+        {
+          "file": "nettle-3.10.2.tar.gz",
+          "sha256": "fe9ff51cb1f2abb5e65a6b8c10a92da0ab5ab6eaf26e7fc2b675c45f1fb519b5",
+          "urls": [
+            "mirror://gnu/nettle/nettle-3.10.2.tar.gz",
+            "https://sources.cdn.openwrt.org/nettle-3.10.2.tar.gz",
+            "https://sources.openwrt.org/nettle-3.10.2.tar.gz",
+            "https://mirror2.openwrt.org/sources/nettle-3.10.2.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/readline": {
+      "dir": "libs/readline",
+      "makeTarget": "package/feeds/base/readline/compile",
+      "isHost": false,
+      "deps": [
+        "libs/ncurses"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "readline-8.3.tar.gz",
+          "sha256": "fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f627976f9061cc",
+          "urls": [
+            "mirror://gnu/readline/readline-8.3.tar.gz",
+            "https://sources.cdn.openwrt.org/readline-8.3.tar.gz",
+            "https://sources.openwrt.org/readline-8.3.tar.gz",
+            "https://mirror2.openwrt.org/sources/readline-8.3.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "libs/sysfsutils": {
+      "dir": "libs/sysfsutils",
+      "makeTarget": "package/feeds/base/sysfsutils/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "sysfsutils-2.1.0.tar.gz",
+          "sha256": "e865de2c1f559fff0d3fc936e660c0efaf7afe662064f2fb97ccad1ec28d208a",
+          "urls": [
+            "mirror://sourceforge/linux-diag/sysfsutils-2.1.0.tar.gz",
+            "https://sources.cdn.openwrt.org/sysfsutils-2.1.0.tar.gz",
+            "https://sources.openwrt.org/sysfsutils-2.1.0.tar.gz",
+            "https://mirror2.openwrt.org/sources/sysfsutils-2.1.0.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/services/bridger": {
+      "dir": "network/services/bridger",
+      "makeTarget": "package/feeds/base/bridger/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libbpf"
+      ],
+      "configPackages": [
+        "bridger"
+      ],
+      "downloads": [
+        {
+          "file": "bridger-2026.11.22~8c0806b7.tar.zst",
+          "sha256": "d46b5b0c7584003b01fffc27cd9ca74f06caf0d46194c8b777c7b55a376adfba",
+          "urls": [
+            "https://sources.cdn.openwrt.org/bridger-2026.11.22~8c0806b7.tar.zst",
+            "https://sources.openwrt.org/bridger-2026.11.22~8c0806b7.tar.zst",
+            "https://mirror2.openwrt.org/sources/bridger-2026.11.22~8c0806b7.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": true
+    },
+    "network/services/dnsmasq": {
+      "dir": "network/services/dnsmasq",
+      "makeTarget": "package/feeds/base/dnsmasq/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libnetfilter-conntrack",
+        "libs/nettle"
+      ],
+      "configPackages": [
+        "dnsmasq",
+        "dnsmasq-full"
+      ],
+      "downloads": [
+        {
+          "file": "dnsmasq-2.93.tar.xz",
+          "sha256": "0c00d4e5c97c8306e5fb932b348b34269c9c29a0e7df0e8e82958b407092bc19",
+          "urls": [
+            "https://thekelleys.org.uk/dnsmasq/dnsmasq-2.93.tar.xz",
+            "https://sources.cdn.openwrt.org/dnsmasq-2.93.tar.xz",
+            "https://sources.openwrt.org/dnsmasq-2.93.tar.xz",
+            "https://mirror2.openwrt.org/sources/dnsmasq-2.93.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/services/hostapd": {
+      "dir": "network/services/hostapd",
+      "makeTarget": "package/feeds/base/hostapd/compile",
+      "isHost": false,
+      "deps": [
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "hostapd-common",
+        "hostapd-utils",
+        "wpad-basic-mbedtls",
+        "wpad-mbedtls"
+      ],
+      "downloads": [
+        {
+          "file": "hostapd-2026.12.03~96e58eab.tar.zst",
+          "sha256": "887ce6f40aa1a23ccbd1ff06c80c09d8ec549f96355158319e6f4ab028020fc7",
+          "urls": [
+            "https://sources.cdn.openwrt.org/hostapd-2026.12.03~96e58eab.tar.zst",
+            "https://sources.openwrt.org/hostapd-2026.12.03~96e58eab.tar.zst",
+            "https://mirror2.openwrt.org/sources/hostapd-2026.12.03~96e58eab.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/services/ppp": {
+      "dir": "network/services/ppp",
+      "makeTarget": "package/feeds/base/ppp/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libpcap",
+        "network/utils/resolveip"
+      ],
+      "configPackages": [
+        "ppp",
+        "ppp-mod-pppoe"
+      ],
+      "downloads": [
+        {
+          "file": "ppp-2.5.5.tar.gz",
+          "sha256": "0ebbcfef906d16cfbb9cbdd19c0d92aa3df2fd8fdd29731f614c58d16a279aa5",
+          "urls": [
+            "https://download.samba.org/pub/ppp/ppp-2.5.5.tar.gz",
+            "https://sources.cdn.openwrt.org/ppp-2.5.5.tar.gz",
+            "https://sources.openwrt.org/ppp-2.5.5.tar.gz",
+            "https://mirror2.openwrt.org/sources/ppp-2.5.5.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/services/uhttpd": {
+      "dir": "network/services/uhttpd",
+      "makeTarget": "package/feeds/base/uhttpd/compile",
+      "isHost": false,
+      "deps": [
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "uhttpd",
+        "uhttpd-mod-ubus",
+        "uhttpd-mod-ucode"
+      ],
+      "downloads": [
+        {
+          "file": "uhttpd-2026.11.05~93b05e0b.tar.zst",
+          "sha256": "8305c6d4c63aa3c8f6471c55256a378dd9ee3b2898e0b3c096540ba4ec23f2db",
+          "urls": [
+            "https://sources.cdn.openwrt.org/uhttpd-2026.11.05~93b05e0b.tar.zst",
+            "https://sources.openwrt.org/uhttpd-2026.11.05~93b05e0b.tar.zst",
+            "https://mirror2.openwrt.org/sources/uhttpd-2026.11.05~93b05e0b.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/utils/ethtool": {
+      "dir": "network/utils/ethtool",
+      "makeTarget": "package/feeds/base/ethtool/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "ethtool-full"
+      ],
+      "downloads": [
+        {
+          "file": "ethtool-7.2.tar.xz",
+          "sha256": "44256ddf4631ed08d816b7b8725f4b2e0f05e96b8c7ca64ee5c81449da2b6507",
+          "urls": [
+            "mirror://kernel/software/network/ethtool/ethtool-7.2.tar.xz",
+            "https://sources.cdn.openwrt.org/ethtool-7.2.tar.xz",
+            "https://sources.openwrt.org/ethtool-7.2.tar.xz",
+            "https://mirror2.openwrt.org/sources/ethtool-7.2.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/utils/iproute2": {
+      "dir": "network/utils/iproute2",
+      "makeTarget": "package/feeds/base/iproute2/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libbpf",
+        "network/utils/iptables"
+      ],
+      "configPackages": [
+        "ip-full",
+        "tc-tiny"
+      ],
+      "downloads": [
+        {
+          "file": "iproute2-7.3.0.tar.xz",
+          "sha256": "5c1789d290bba048a6135ed1ab81b0402dd0fb528d1f1421765c42b1fc3d6289",
+          "urls": [
+            "mirror://kernel/linux/utils/net/iproute2/iproute2-7.3.0.tar.xz",
+            "https://sources.cdn.openwrt.org/iproute2-7.3.0.tar.xz",
+            "https://sources.openwrt.org/iproute2-7.3.0.tar.xz",
+            "https://mirror2.openwrt.org/sources/iproute2-7.3.0.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/utils/iptables": {
+      "dir": "network/utils/iptables",
+      "makeTarget": "package/feeds/base/iptables/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "iptables-1.8.10.tar.xz",
+          "sha256": "5cc255c189356e317d070755ce9371eb63a1b783c34498fb8c30264f3cc59c9c",
+          "urls": [
+            "https://netfilter.org/projects/iptables/files/iptables-1.8.10.tar.xz",
+            "https://sources.cdn.openwrt.org/iptables-1.8.10.tar.xz",
+            "https://sources.openwrt.org/iptables-1.8.10.tar.xz",
+            "https://mirror2.openwrt.org/sources/iptables-1.8.10.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/utils/iwinfo": {
+      "dir": "network/utils/iwinfo",
+      "makeTarget": "package/feeds/base/iwinfo/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libiwinfo",
+        "libiwinfo-data"
+      ],
+      "downloads": [
+        {
+          "file": "libiwinfo-2026.12.16~fddb8642.tar.zst",
+          "sha256": "9ceaf9c84fe8fe7baae2ec0e751f9d6bc94e0f3520faae80e2ade1da13bceae9",
+          "urls": [
+            "https://sources.cdn.openwrt.org/libiwinfo-2026.12.16~fddb8642.tar.zst",
+            "https://sources.openwrt.org/libiwinfo-2026.12.16~fddb8642.tar.zst",
+            "https://mirror2.openwrt.org/sources/libiwinfo-2026.12.16~fddb8642.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/utils/resolveip": {
+      "dir": "network/utils/resolveip",
+      "makeTarget": "package/feeds/base/resolveip/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "resolveip"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/utils/tcpdump": {
+      "dir": "network/utils/tcpdump",
+      "makeTarget": "package/feeds/base/tcpdump/compile",
+      "isHost": false,
+      "deps": [
+        "libs/libpcap"
+      ],
+      "configPackages": [
+        "tcpdump-mini"
+      ],
+      "downloads": [
+        {
+          "file": "tcpdump-4.99.7.tar.gz",
+          "sha256": "8be364e28d3b745ef1459b385cd2f4bc0e1ebad7a5d2ebdf70071d6c9b5b9a54",
+          "urls": [
+            "https://www.tcpdump.org/release/tcpdump-4.99.7.tar.gz",
+            "https://sources.cdn.openwrt.org/tcpdump-4.99.7.tar.gz",
+            "https://sources.openwrt.org/tcpdump-4.99.7.tar.gz",
+            "https://mirror2.openwrt.org/sources/tcpdump-4.99.7.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "network/utils/wireguard-tools": {
+      "dir": "network/utils/wireguard-tools",
+      "makeTarget": "package/feeds/base/wireguard-tools/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "wireguard-tools"
+      ],
+      "downloads": [
+        {
+          "file": "wireguard-tools-1.0.20260223.tar.xz",
+          "sha256": "af459827b80bfd31b83b08077f4b5843acb7d18ad9a33a2ef532d3090f291fbf",
+          "urls": [
+            "https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-1.0.20260223.tar.xz",
+            "https://sources.cdn.openwrt.org/wireguard-tools-1.0.20260223.tar.xz",
+            "https://sources.openwrt.org/wireguard-tools-1.0.20260223.tar.xz",
+            "https://mirror2.openwrt.org/sources/wireguard-tools-1.0.20260223.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "system/rpcd": {
+      "dir": "system/rpcd",
+      "makeTarget": "package/feeds/base/rpcd/compile",
+      "isHost": false,
+      "deps": [
+        "network/utils/iwinfo",
+        "utils/ucode"
+      ],
+      "configPackages": [
+        "rpcd",
+        "rpcd-mod-file",
+        "rpcd-mod-iwinfo",
+        "rpcd-mod-ucode"
+      ],
+      "downloads": [
+        {
+          "file": "rpcd-2026.10.28~469d7852.tar.zst",
+          "sha256": "dec618e00ee5550b360498997fc5c4725526243e22e866aab3d584e919e0603d",
+          "urls": [
+            "https://sources.cdn.openwrt.org/rpcd-2026.10.28~469d7852.tar.zst",
+            "https://sources.openwrt.org/rpcd-2026.10.28~469d7852.tar.zst",
+            "https://mirror2.openwrt.org/sources/rpcd-2026.10.28~469d7852.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "utils/bzip2": {
+      "dir": "utils/bzip2",
+      "makeTarget": "package/feeds/base/bzip2/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "bzip2-1.0.8.tar.gz",
+          "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+          "urls": [
+            "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+            "https://sources.cdn.openwrt.org/bzip2-1.0.8.tar.gz",
+            "https://sources.openwrt.org/bzip2-1.0.8.tar.gz",
+            "https://mirror2.openwrt.org/sources/bzip2-1.0.8.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "utils/bzip2/host": {
+      "dir": "utils/bzip2",
+      "makeTarget": "package/feeds/base/bzip2/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "bzip2-1.0.8.tar.gz",
+          "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+          "urls": [
+            "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+            "https://sources.cdn.openwrt.org/bzip2-1.0.8.tar.gz",
+            "https://sources.openwrt.org/bzip2-1.0.8.tar.gz",
+            "https://mirror2.openwrt.org/sources/bzip2-1.0.8.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "utils/lua/host": {
+      "dir": "utils/lua",
+      "makeTarget": "package/feeds/base/lua/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "lua-5.1.5.tar.gz",
+          "sha256": "2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333",
+          "urls": [
+            "https://www.lua.org/ftp/lua-5.1.5.tar.gz",
+            "https://www.tecgraf.puc-rio.br/lua/ftp/lua-5.1.5.tar.gz",
+            "https://sources.cdn.openwrt.org/lua-5.1.5.tar.gz",
+            "https://sources.openwrt.org/lua-5.1.5.tar.gz",
+            "https://mirror2.openwrt.org/sources/lua-5.1.5.tar.gz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "utils/px5g-mbedtls": {
+      "dir": "utils/px5g-mbedtls",
+      "makeTarget": "package/feeds/base/px5g-mbedtls/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "px5g-mbedtls"
+      ],
+      "downloads": [],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "utils/ucode": {
+      "dir": "utils/ucode",
+      "makeTarget": "package/feeds/base/ucode/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libucode",
+        "ucode",
+        "ucode-mod-digest",
+        "ucode-mod-fs",
+        "ucode-mod-log",
+        "ucode-mod-nl80211",
+        "ucode-mod-rtnl",
+        "ucode-mod-ubus",
+        "ucode-mod-uci",
+        "ucode-mod-uloop"
+      ],
+      "downloads": [
+        {
+          "file": "ucode-2026.12.13~fda347dd.tar.zst",
+          "sha256": "2364d0ef01f119365e003e84b8cf4ee92aef4cd97a4951fc2fdba7f9074b2712",
+          "urls": [
+            "https://sources.cdn.openwrt.org/ucode-2026.12.13~fda347dd.tar.zst",
+            "https://sources.openwrt.org/ucode-2026.12.13~fda347dd.tar.zst",
+            "https://mirror2.openwrt.org/sources/ucode-2026.12.13~fda347dd.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "utils/ucode/host": {
+      "dir": "utils/ucode",
+      "makeTarget": "package/feeds/base/ucode/host/compile",
+      "isHost": true,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "ucode-2026.12.13~fda347dd.tar.zst",
+          "sha256": "2364d0ef01f119365e003e84b8cf4ee92aef4cd97a4951fc2fdba7f9074b2712",
+          "urls": [
+            "https://sources.cdn.openwrt.org/ucode-2026.12.13~fda347dd.tar.zst",
+            "https://sources.openwrt.org/ucode-2026.12.13~fda347dd.tar.zst",
+            "https://mirror2.openwrt.org/sources/ucode-2026.12.13~fda347dd.tar.zst"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
+    "utils/util-linux": {
+      "dir": "utils/util-linux",
+      "makeTarget": "package/feeds/base/util-linux/compile",
+      "isHost": false,
+      "deps": [
+        "libs/ncurses"
+      ],
+      "configPackages": [
+        "libuuid"
+      ],
+      "downloads": [
+        {
+          "file": "util-linux-2.42.4.tar.xz",
+          "sha256": "fbd62a100ab7bb8746ba0661255c3c48185b1e9021507c624da01fbc696330ec",
+          "urls": [
+            "mirror://kernel/linux/utils/util-linux/v2.42/util-linux-2.42.4.tar.xz",
+            "https://sources.cdn.openwrt.org/util-linux-2.42.4.tar.xz",
+            "https://sources.openwrt.org/util-linux-2.42.4.tar.xz",
+            "https://mirror2.openwrt.org/sources/util-linux-2.42.4.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    }
+  }
+}
