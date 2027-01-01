@@ -16,11 +16,25 @@ let
     # CONFIG_DROPBEAR_SMALL_CODE is not set
     CONFIG_PACKAGE_kmod-pppoe=m
     CONFIG_PACKAGE_kmod-wireguard=m
+    CONFIG_PACKAGE_kmod-sched-core=m
     CONFIG_PACKAGE_kmod-sched-cake=m
+    CONFIG_PACKAGE_kmod-sched-flower=m
+    CONFIG_PACKAGE_kmod-sched-bpf=m
+    CONFIG_PACKAGE_kmod-sched-act-vlan=m
     CONFIG_PACKAGE_kmod-ifb=m
     CONFIG_PACKAGE_kmod-tun=m
     CONFIG_PACKAGE_kmod-nf-conntrack-netlink=m
     CONFIG_PACKAGE_kmod-i2c-dev=m
+    CONFIG_PACKAGE_bridger=m
+    ${pkgs.lib.concatMapStringsSep "\n" (v: "# CONFIG_PACKAGE_trusted-firmware-a-${v} is not set") [
+      "mt7981-ram-ddr3"
+      "mt7981-ram-ddr4"
+      "mt7986-ram-ddr3"
+      "mt7986-ram-ddr4"
+      "mt7987-ram-comb"
+      "mt7988-ram-comb"
+      "mt7988-ram-ddr4"
+    ]}
   '';
 
   openwrt = nix-openwrt.lib.build {
@@ -31,7 +45,12 @@ let
     target = "mediatek";
     subtarget = "filogic";
     profile = "keenetic_kn-1012";
-    downloadsHash = "sha256-UD44x3AS973t3cJ7wGZG1tzS4D21+IySUrq2DP1UweM=";
+    downloadsHash = "sha256-kvKL+Hc3DiU2C0KhsERNr3c8sV9PN0Tjphr4Vmg5OHc=";
+    extraBuildInputs = [
+      pkgs.llvmPackages.clang-unwrapped
+      pkgs.llvmPackages.llvm
+      pkgs.bc
+    ];
     patches = {
       "target/linux/generic/pending-6.18/758-net-sfp-add-quirk-for-ODI-DFP-34X.patch" =
         ../patches/kernel/758-net-sfp-add-quirk-for-ODI-DFP-34X.patch;
@@ -41,6 +60,7 @@ let
     extraConfig = ''
       CONFIG_DEVEL=y
       # CONFIG_AUTOREBUILD is not set
+      CONFIG_BPF_TOOLCHAIN_HOST=y
       CONFIG_LOCALMIRROR="https://sources.cdn.openwrt.org"
     '';
   };
@@ -230,6 +250,7 @@ let
     "-dnsmasq"
     "-wpad-basic-mbedtls"
     "wireless-regdb"
+    "bridger"
   ]
   ++ wifiPackages
   ++ corePackages
