@@ -38,18 +38,23 @@ jobs:
             echo "run=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Free disk space
+      - uses: wimpysworld/nothing-but-nix@b2574ec1cf1462bee0a34de0fb6ff11ad3c43cb2 # v12
         if: steps.changes.outputs.run == 'true'
-        run: |
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
-          df -h /
+        with:
+          nix-permission-edict: true
+          hatchet-protocol: cleave
 
       - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
         if: steps.changes.outputs.run == 'true'
         with:
           extra_nix_config: |
+            build-dir = /nix/_build
             max-jobs = auto
             cores = 0
+
+      - name: Create Nix build directory
+        if: steps.changes.outputs.run == 'true'
+        run: sudo mkdir -p /nix/_build
 
       - uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v18.0.0
         if: steps.changes.outputs.run == 'true'
