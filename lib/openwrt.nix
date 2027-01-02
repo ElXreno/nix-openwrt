@@ -496,6 +496,17 @@ let
         ++ lib.optionals meta.needsGoBootstrap [ pkgs.go ]
         ++ extraInputs;
       pkgExtraCfg = ovr.extraConfig or "";
+      pkgPatches = ovr.patches or [ ];
+      pkgPatchSnippet = lib.optionalString (pkgPatches != [ ]) (
+        "\nmkdir -p \"$dst_cur/$leaf/patches\"\n"
+        + lib.concatMapStringsSep "\n" (
+          p:
+          let
+            patchName = if lib.isDerivation p then p.name else builtins.baseNameOf (toString p);
+          in
+          "cp ${lib.escapeShellArg "${p}"} \"$dst_cur/$leaf/patches/\"${lib.escapeShellArg patchName}"
+        ) pkgPatches
+      );
       pkgDir = lib.removeSuffix "/compile" (lib.removeSuffix "/host/compile" meta.makeTarget);
     in
     wrapInFHS pkgFhs (
@@ -549,7 +560,7 @@ let
           done
           leaf="''${parts[$last]}"
           cp -rL "$src_cur/$leaf" "$dst_cur/$leaf"
-          chmod -R u+w "$dst_cur/$leaf"
+          chmod -R u+w "$dst_cur/$leaf"${pkgPatchSnippet}
 
           mkdir -p scripts
           for item in "${base}/sdk/scripts"/*; do

@@ -157,6 +157,21 @@ let
       "feeds/packages/tailscale" = {
         goModHash = "sha256-xwSF8/l5/lLR1BESuAcLSOcpsVgzHWegn30o8Q3FzLQ=";
       };
+      "feeds/packages/usteer" = {
+        patches = [
+          # https://github.com/openwrt/usteer/pull/28
+          (pkgs.fetchpatch {
+            name = "010-ubus-accept-band-steering-signal-threshold.patch";
+            url = "https://github.com/openwrt/usteer/commit/ae3ccc7c51ed6d54ab50f9bde38d53b3931e896a.patch";
+            hash = "sha256-nmsrw8JFyqZcHj37ItOSPAtDcfG06trvYKMXM/YGMgs=";
+          })
+        ];
+      };
+      "feeds/regdb/wireless-regdb" = {
+        patches = [
+          ../patches/wireless-regdb/901-by-no-dfs-unii2a.patch
+        ];
+      };
     };
   };
 
