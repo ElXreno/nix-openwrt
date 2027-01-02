@@ -1,16 +1,7 @@
 diff --git a/db.txt b/db.txt
-index d0d51c2..8ea7e2d 100644
+index d0d51c2..d9b4aa5 100644
 --- a/db.txt
 +++ b/db.txt
-@@ -218,7 +218,7 @@ country BA: DFS-ETSI
- country BB: DFS-FCC
- 	(2402 - 2482 @ 40), (20)
- 	(5170 - 5250 @ 80), (23), AUTO-BW
--	(5250 - 5330 @ 80), (23), DFS, AUTO-BW
-+	(5250 - 5330 @ 80), (23), AUTO-BW
- 	(5735 - 5835 @ 80), (30)
- 
- country BD: DFS-JP
 @@ -389,7 +389,7 @@ country BW: DFS-ETSI
  country BY: DFS-ETSI
  	(2402 - 2482 @ 40), (20)
@@ -20,48 +11,3 @@ index d0d51c2..8ea7e2d 100644
  	(5490 - 5710 @ 160), (27), DFS
  
  country BZ: DFS-JP
-@@ -631,7 +631,7 @@ country DK: DFS-ETSI
- country DM: DFS-FCC
- 	(2402 - 2472 @ 40), (30)
- 	(5170 - 5250 @ 80), (17), AUTO-BW
--	(5250 - 5330 @ 80), (23), DFS, AUTO-BW
-+	(5250 - 5330 @ 80), (23), AUTO-BW
- 	(5735 - 5835 @ 80), (30)
- 
- # Source:
-@@ -639,7 +639,7 @@ country DM: DFS-FCC
- country DO: DFS-FCC
- 	(2402 - 2472 @ 40), (30)
- 	(5170 - 5250 @ 80), (17), AUTO-BW
--	(5250 - 5330 @ 80), (23), DFS, AUTO-BW
-+	(5250 - 5330 @ 80), (23), AUTO-BW
- 	(5735 - 5835 @ 80), (30)
- 	(5925 - 7125 @ 320), (15), NO-OUTDOOR
- 
-@@ -879,7 +879,7 @@ country GU: DFS-FCC
- country GY:
- 	(2402 - 2482 @ 40), (30)
- 	(5170 - 5250 @ 80), (23), AUTO-BW
--	(5250 - 5330 @ 80), (23), DFS, AUTO-BW
-+	(5250 - 5330 @ 80), (23), AUTO-BW
- 	(5490 - 5730 @ 160), (23), DFS
- 	(5735 - 5835 @ 80), (30)
- 
-@@ -2103,7 +2103,7 @@ country US: DFS-FCC
- country UY: DFS-FCC
- 	(2402 - 2482 @ 40), (20)
- 	(5170 - 5250 @ 80), (23), AUTO-BW
--	(5250 - 5330 @ 80), (23), DFS, AUTO-BW
-+	(5250 - 5330 @ 80), (23), AUTO-BW
- 	(5735 - 5835 @ 80), (30)
- 
- # Source:
-@@ -2135,7 +2135,7 @@ country VC: DFS-ETSI
- country VE: DFS-FCC
- 	(2402 - 2482 @ 40), (30)
- 	(5170 - 5250 @ 80), (23), AUTO-BW
--	(5250 - 5330 @ 80), (23), DFS, AUTO-BW
-+	(5250 - 5330 @ 80), (23), AUTO-BW
- 	(5735 - 5835 @ 80), (30)
- 
- country VI: DFS-FCC
