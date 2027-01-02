@@ -1868,6 +1868,30 @@
       "needsGoBootstrap": false,
       "needsBpf": false
     },
+    "feeds/packages/acl": {
+      "dir": "feeds/packages/acl",
+      "makeTarget": "package/feeds/packages/acl/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/attr"
+      ],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "acl-2.4.0.tar.xz",
+          "sha256": "e661131456d2708a01c614a0f400e11d7d1bfaeb6f3e74b75bb980b72f0161a3",
+          "urls": [
+            "mirror://savannah/acl/acl-2.4.0.tar.xz",
+            "https://sources.cdn.openwrt.org/acl-2.4.0.tar.xz",
+            "https://sources.openwrt.org/acl-2.4.0.tar.xz",
+            "https://mirror2.openwrt.org/sources/acl-2.4.0.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
     "feeds/packages/adblock-fast": {
       "dir": "feeds/packages/adblock-fast",
       "makeTarget": "package/feeds/packages/adblock-fast/compile",
@@ -1982,6 +2006,35 @@
       "needsGoBootstrap": false,
       "needsBpf": false
     },
+    "feeds/packages/coreutils": {
+      "dir": "feeds/packages/coreutils",
+      "makeTarget": "package/feeds/packages/coreutils/compile",
+      "isHost": false,
+      "deps": [
+        "feeds/packages/acl",
+        "libs/gmp",
+        "libs/libcap"
+      ],
+      "configPackages": [
+        "coreutils",
+        "coreutils-sort"
+      ],
+      "downloads": [
+        {
+          "file": "coreutils-9.12.tar.xz",
+          "sha256": "a480198559733e9b3da999e90543ac6f888a2caa544d8d664c5a1f17e528e210",
+          "urls": [
+            "mirror://gnu/coreutils/coreutils-9.12.tar.xz",
+            "https://sources.cdn.openwrt.org/coreutils-9.12.tar.xz",
+            "https://sources.openwrt.org/coreutils-9.12.tar.xz",
+            "https://mirror2.openwrt.org/sources/coreutils-9.12.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
     "feeds/packages/curl": {
       "dir": "feeds/packages/curl",
       "makeTarget": "package/feeds/packages/curl/compile",
@@ -2082,6 +2135,33 @@
       "needsGoBootstrap": false,
       "needsBpf": false
     },
+    "feeds/packages/gawk": {
+      "dir": "feeds/packages/gawk",
+      "makeTarget": "package/feeds/packages/gawk/compile",
+      "isHost": false,
+      "deps": [
+        "libs/ncurses",
+        "libs/readline"
+      ],
+      "configPackages": [
+        "gawk"
+      ],
+      "downloads": [
+        {
+          "file": "gawk-5.4.2.tar.xz",
+          "sha256": "b95e4909533b5f988c6b5e5539b3b3ddf76e7d7df02ca2e5b5b7d6f62db78e6a",
+          "urls": [
+            "mirror://gnu/gawk/gawk-5.4.2.tar.xz",
+            "https://sources.cdn.openwrt.org/gawk-5.4.2.tar.xz",
+            "https://sources.openwrt.org/gawk-5.4.2.tar.xz",
+            "https://mirror2.openwrt.org/sources/gawk-5.4.2.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
     "feeds/packages/gdbm": {
       "dir": "feeds/packages/gdbm",
       "makeTarget": "package/feeds/packages/gdbm/compile",
@@ -2109,7 +2189,8 @@
       "makeTarget": "package/feeds/packages/glib2/compile",
       "isHost": false,
       "deps": [
-        "feeds/packages/attr"
+        "feeds/packages/attr",
+        "libs/pcre2"
       ],
       "configPackages": [],
       "downloads": [
@@ -2204,6 +2285,32 @@
       ],
       "isGo": false,
       "needsGoBootstrap": true,
+      "needsBpf": false
+    },
+    "feeds/packages/grep": {
+      "dir": "feeds/packages/grep",
+      "makeTarget": "package/feeds/packages/grep/compile",
+      "isHost": false,
+      "deps": [
+        "libs/pcre2"
+      ],
+      "configPackages": [
+        "grep"
+      ],
+      "downloads": [
+        {
+          "file": "grep-3.12.tar.xz",
+          "sha256": "2649b27c0e90e632eadcd757be06c6e9a4f48d941de51e7c0f83ff76408a07b9",
+          "urls": [
+            "mirror://gnu/grep/grep-3.12.tar.xz",
+            "https://sources.cdn.openwrt.org/grep-3.12.tar.xz",
+            "https://sources.openwrt.org/grep-3.12.tar.xz",
+            "https://mirror2.openwrt.org/sources/grep-3.12.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
       "needsBpf": false
     },
     "feeds/packages/htop": {
@@ -2829,6 +2936,30 @@
       "needsGoBootstrap": false,
       "needsBpf": false
     },
+    "feeds/packages/sed": {
+      "dir": "feeds/packages/sed",
+      "makeTarget": "package/feeds/packages/sed/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "sed"
+      ],
+      "downloads": [
+        {
+          "file": "sed-4.10.tar.xz",
+          "sha256": "b8e72182b2ec96a3574e2998c47b7aaa64cc20ce000d8e9ac313cc07cecf28c7",
+          "urls": [
+            "mirror://gnu/sed/sed-4.10.tar.xz",
+            "https://sources.cdn.openwrt.org/sed-4.10.tar.xz",
+            "https://sources.openwrt.org/sed-4.10.tar.xz",
+            "https://mirror2.openwrt.org/sources/sed-4.10.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
     "feeds/packages/sqlite3": {
       "dir": "feeds/packages/sqlite3",
       "makeTarget": "package/feeds/packages/sqlite3/compile",
@@ -3158,6 +3289,28 @@
       "needsGoBootstrap": false,
       "needsBpf": false
     },
+    "libs/libcap": {
+      "dir": "libs/libcap",
+      "makeTarget": "package/feeds/base/libcap/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [],
+      "downloads": [
+        {
+          "file": "libcap-2.78.tar.xz",
+          "sha256": "0d621e562fd932ccf67b9660fb018e468a683d7b827541df27813228c996bb11",
+          "urls": [
+            "mirror://kernel/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz",
+            "https://sources.cdn.openwrt.org/libcap-2.78.tar.xz",
+            "https://sources.openwrt.org/libcap-2.78.tar.xz",
+            "https://mirror2.openwrt.org/sources/libcap-2.78.tar.xz"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
     "libs/libffi/host": {
       "dir": "libs/libffi",
       "makeTarget": "package/feeds/base/libffi/host/compile",
@@ -3395,6 +3548,30 @@
       "needsGoBootstrap": false,
       "needsBpf": false
     },
+    "libs/pcre2": {
+      "dir": "libs/pcre2",
+      "makeTarget": "package/feeds/base/pcre2/compile",
+      "isHost": false,
+      "deps": [],
+      "configPackages": [
+        "libpcre2"
+      ],
+      "downloads": [
+        {
+          "file": "pcre2-10.50.tar.bz2",
+          "sha256": "7fab184d17d8f24f52deb4eb3782af7484541913cbc75295c5d292b1cf9e1a1d",
+          "urls": [
+            "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2",
+            "https://sources.cdn.openwrt.org/pcre2-10.50.tar.bz2",
+            "https://sources.openwrt.org/pcre2-10.50.tar.bz2",
+            "https://mirror2.openwrt.org/sources/pcre2-10.50.tar.bz2"
+          ]
+        }
+      ],
+      "isGo": false,
+      "needsGoBootstrap": false,
+      "needsBpf": false
+    },
     "libs/readline": {
       "dir": "libs/readline",
       "makeTarget": "package/feeds/base/readline/compile",
@@ -3402,7 +3579,9 @@
       "deps": [
         "libs/ncurses"
       ],
-      "configPackages": [],
+      "configPackages": [
+        "libreadline"
+      ],
       "downloads": [
         {
           "file": "readline-8.3.tar.gz",

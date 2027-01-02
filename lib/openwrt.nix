@@ -497,16 +497,25 @@ let
         ++ extraInputs;
       pkgExtraCfg = ovr.extraConfig or "";
       pkgPatches = ovr.patches or [ ];
-      pkgPatchSnippet = lib.optionalString (pkgPatches != [ ]) (
-        "\nmkdir -p \"$dst_cur/$leaf/patches\"\n"
-        + lib.concatMapStringsSep "\n" (
-          p:
-          let
-            patchName = if lib.isDerivation p then p.name else builtins.baseNameOf (toString p);
-          in
-          "cp ${lib.escapeShellArg "${p}"} \"$dst_cur/$leaf/patches/\"${lib.escapeShellArg patchName}"
-        ) pkgPatches
-      );
+      pkgDirPatches = ovr.dirPatches or [ ];
+      pkgPatchSnippet =
+        lib.optionalString (pkgPatches != [ ]) (
+          "\nmkdir -p \"$dst_cur/$leaf/patches\"\n"
+          + lib.concatMapStringsSep "\n" (
+            p:
+            let
+              patchName = if lib.isDerivation p then p.name else builtins.baseNameOf (toString p);
+            in
+            "cp ${lib.escapeShellArg "${p}"} \"$dst_cur/$leaf/patches/\"${lib.escapeShellArg patchName}"
+          ) pkgPatches
+        )
+        + lib.optionalString (pkgDirPatches != [ ]) (
+          "\n"
+          + lib.concatMapStringsSep "\n" (
+            p:
+            "patch -p1 --batch --fuzz=0 --no-backup-if-mismatch -d \"$dst_cur/$leaf\" -i ${lib.escapeShellArg "${p}"}"
+          ) pkgDirPatches
+        );
       pkgDir = lib.removeSuffix "/compile" (lib.removeSuffix "/host/compile" meta.makeTarget);
     in
     wrapInFHS pkgFhs (

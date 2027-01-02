@@ -1,0 +1,14 @@
+diff --git a/files/lib/adblock-fast/adblock-fast.uc b/files/lib/adblock-fast/adblock-fast.uc
+index 55cfd30..e663c9d 100644
+--- a/files/lib/adblock-fast/adblock-fast.uc
++++ b/files/lib/adblock-fast/adblock-fast.uc
+@@ -2601,7 +2601,8 @@ function start(args) {
+ 	}
+ 
+ 	// Compressed cache: create or remove
+-	if (cfg.compressed_cache && !adb_file('test_gzip') && adb_file('test')) {
++	if (cfg.compressed_cache && adb_file('test_gzip')) {
++	} else if (cfg.compressed_cache && adb_file('test')) {
+ 		let start_time = time();
+ 		let step_title = 'Creating ' + cfg.dns + ' compressed cache';
+ 		output.info(step_title + ' ');

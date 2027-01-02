@@ -86,6 +86,10 @@ let
     "luci-app-sqm"
     "adblock-fast"
     "luci-app-adblock-fast"
+    "gawk"
+    "grep"
+    "sed"
+    "coreutils-sort"
     "ethtool-full"
     "i2c-tools"
     "tcpdump-mini"
@@ -170,6 +174,11 @@ let
       "feeds/regdb/wireless-regdb" = {
         patches = [
           ../patches/wireless-regdb/901-by-no-dfs-unii2a.patch
+        ];
+      };
+      "feeds/packages/adblock-fast" = {
+        dirPatches = [
+          ../patches/adblock-fast/010-keep-compressed-cache.patch
         ];
       };
     };
